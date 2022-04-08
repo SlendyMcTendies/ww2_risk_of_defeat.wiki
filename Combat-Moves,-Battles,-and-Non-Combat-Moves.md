@@ -34,7 +34,7 @@ _**TRANSPORTING COST**_ is a statistic unique to Ground Units. This value determ
 
 _**TRANSPORTING CAPACITY**_ is a statistic that represents how much "space" a vehicle has to transport other units. The total Transporting Cost of the units cannot exceed the Transporting Capacity of a vehicle. When units are successfully loaded into a vehicle, those units will move with the vehicle during movement phases until they are unloaded. _You cannot unload units onto friendly territory (including your own) during the Combat Move phase, and you cannot unload units onto enemy territory during the Non-Combat Move phase._
 
-_**AIR ATTACK**_ similar to the normal Attack stat, this is unique to Air Units and only applies during Air-to-Air combat.
+_**AIR ATTACK**_ is similar to the normal Attack stat but is unique to Air Units and only applies during Air-to-Air combat.
 
 _**SUPPORT ON ATTACK**_ certain units can support other units when they are attacking, increasing the Attack stat of the units that are being supported. Units that have this stat will go into further detail on their Unit Overview page.
 
