@@ -8,7 +8,7 @@ Gameplay
 ---
 [Beginning the Game](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Beginning-the-Game)
 
-Purchasing Units (Economy)
+[Purchasing Units (Economy)](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Purchasing-Units-(Economy))
 
 Politics (War and Alliances)
 
