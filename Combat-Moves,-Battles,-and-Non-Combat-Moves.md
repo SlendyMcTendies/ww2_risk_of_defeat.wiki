@@ -57,6 +57,8 @@ Now the Defenders get to "return fire" and roll their own 6-sided die. Even thou
 
 If the Defender rolled a 1 or 2, then the Attacker's Infantry unit would also be removed at the end of the combat round and the Defender would technically win. Even though the Defender lost their unit, they still maintain control of the territory the unit was defending and can reinforce it as long as another enemy doesn't send units to the now undefended territory before the Defender's next turn.
 
+The combat flow gets more complicated when more units get involved.
+
 ## Non-Combat Moves
 
 Non-Combat Moves are simply unit movements that do not result in combat. This phase is when you can move units through Neutral territory and unload units onto Allied territory.
