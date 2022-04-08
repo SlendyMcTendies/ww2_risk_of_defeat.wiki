@@ -10,11 +10,9 @@ Gameplay
 
 [Purchasing Units (Economy)](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Purchasing-Units-(Economy))
 
-Politics (War and Alliances)
+[Politics (War and Alliances)](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Politics-(War-and-Alliances))
 
-Combat Moves & Battles
-
-Non-Combat Moves
+[Combat Moves, Battles, and Non-Combat Moves](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Combat-Moves,-Battles,-and-Non-Combat-Moves)
 
 Unit Placement
 
