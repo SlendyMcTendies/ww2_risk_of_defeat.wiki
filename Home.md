@@ -8,13 +8,13 @@ Gameplay
 ---
 Beginning the Game
 
-Purchasing Units
+Purchasing Units (Economy)
 
 Politics (War and Alliances)
 
-Combat Move & Combat
+Combat Moves & Battles
 
-Non-Combat Move
+Non-Combat Moves
 
 Unit Placement
 
