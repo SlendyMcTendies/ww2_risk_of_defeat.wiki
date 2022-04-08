@@ -42,17 +42,19 @@ Air Units
 
 Sea Units
 ---
-Transport
+[Transport](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Sea-Units#transport-)
 
-Submarine
+[Submarine](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Sea-Units#submarine-)
 
-Destroyer
+[Destroyer](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Sea-Units#destroyer-)
 
-Cruiser
+[Cruiser](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Sea-Units#cruiser-)
 
-Battleship
+[Battleship](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Sea-Units#battleship-)
 
-Carrier (Aircraft Carrier)
+[Carrier (Aircraft Carrier)](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Sea-Units#carrier-aircraft-carrier-)
+
+[Blockades](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Sea-Units#blockades-)
 
 Infrastructure
 ---
