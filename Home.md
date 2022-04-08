@@ -20,17 +20,17 @@ Gameplay
 
 Ground Units
 ---
-Infantry
+[Infantry](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Ground-Units#infantry-)
 
-Marines
+[Marines](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Ground-Units#marines-)
 
-Mechanized Infantry
+[Mechanized Infantry](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Ground-Units#mechanized-infantry-)
 
-Armor (Tanks)
+[Armour](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Ground-Units#armour-)
 
-Artillery
+[Artillery](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Ground-Units#artillery-)
 
-AA Guns
+[AA Gun](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Ground-Units#aa-gun-)
 
 Air Units
 ---
