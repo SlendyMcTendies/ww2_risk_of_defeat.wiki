@@ -16,7 +16,7 @@ Gameplay
 
 [Unit Placement](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Unit-Placement)
 
-Winning the Game
+[Winning the Game](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Winning-the-Game)
 
 Ground Units
 ---
