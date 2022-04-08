@@ -24,7 +24,7 @@ Mechanized Infantry are also very similar to regular Infantry. Mechanized Infant
 
 >Units that can Blitz are able to capture Undefended Enemy Territory (not Unclaimed Territory) and then immediately move to another territory in the Combat Move phase.
 
-## Armor (spelled "Armour" in-game) ![armour](https://user-images.githubusercontent.com/19656239/162410825-e92213e8-16f8-4e17-829b-d852880b6dce.png)
+## Armour ![armour](https://user-images.githubusercontent.com/19656239/162410825-e92213e8-16f8-4e17-829b-d852880b6dce.png)
 
 Attack: 3 | Defense: 3 | Movement: 2
 
