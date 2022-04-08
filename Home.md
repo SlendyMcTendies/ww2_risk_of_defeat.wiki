@@ -14,7 +14,7 @@ Gameplay
 
 [Combat Moves, Battles, and Non-Combat Moves](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Combat-Moves,-Battles,-and-Non-Combat-Moves)
 
-Unit Placement
+[Unit Placement](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Unit-Placement)
 
 Winning the Game
 
