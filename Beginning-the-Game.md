@@ -23,3 +23,19 @@ Players take turns in a pre-determined order for ALL phases, including the terri
 It is important to consider where you place these first units! Even though combat isn't happening yet, THE GAME HAS BEGUN! Start planning your tactics and strategy NOW!
 
 Once the final territory has been claimed, the player first in line (based on the above order) will be be able to Purchase Units.
+
+The full sequence of play for a game is as follows:
+
+>Game Starts
+* Territory Claim (Beginning of Game Only)
+
+>Player's Turn Starts
+* Purchase Units
+* Politics
+* Combat Move
+* Battle
+* Non-Combat Move
+* Place Units
+>Player's Turn Finishes
+
+Players take turns involving the 6 phases outlined above until a Victory Condition is met.
