@@ -1,7 +1,11 @@
 RISK of Defeat is designed to be a hybridization of the classic strategic board-game RISK and the automated Systems of TripleA.
 
-**If you do not know how to navigate TripleA's User Interface, I highly recommend playing through TripleA's built-in Tutorial before playing this map/game.**
 ---
+
+**If you do not know how to navigate TripleA's User Interface, I highly recommend playing through TripleA's built-in Tutorial before playing this map/game.**
+
+---
+
 Before the game begins, you can select how many players will participate by clicking on the Checkboxes to the left of each team's name (under the "Use" column). There are a maximum of 8 teams or players, with a 9th "None" player hidden in local games and only visible/editable to the host of online games. _(This "None" player should always be set to "Do Nothing AI" when given the option. The purpose of this "None" player will be explained in the "Winning the Game" section.)_
 
 Once the players have been decided and the game is launched, you will be greeted with a blank and entirely uncontrolled map. Each player will take turns choosing a territory and placing a single unit on that territory. Every team is given 5 Infantry Units, 4 Armor Units, and a Minor Factory to place on these territories, for a total of 10 Territories per player when territory selection finishes.
