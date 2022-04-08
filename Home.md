@@ -34,11 +34,11 @@ Ground Units
 
 Air Units
 ---
-Fighters
+[Fighters](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Air-Units#fighters-)
 
-Tactical Bombers
+[Tactical Bombers](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Air-Units#tactical-bombers-)
 
-Bombers (Strategic Bombers)
+[Bombers (Strategic Bombers)](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Air-Units#bombers-)
 
 Sea Units
 ---
