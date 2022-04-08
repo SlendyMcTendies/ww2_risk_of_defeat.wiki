@@ -36,4 +36,4 @@ Bombing Damage: 3-8
 
 Bombers (Strategic Bombers) are best at crippling an enemy's economy and infrastructure. With the highest movement stat in the game, Bombers project force in a way no other unit can. On top of this, Bombers can target enemy Factories and cause large amounts of damage to them. However, they are unable to land on Carriers and require both an Airfield and Factory in the same territory to be deployed during Unit Placement.
 
->Bombers require a safe place to land at the end of every turn. Allied and Neutral Territory is acceptable.
+>Bombers require a safe place to land at the end of every turn. Allied and Neutral Territory is acceptable. Carriers cannot support Bombers.
