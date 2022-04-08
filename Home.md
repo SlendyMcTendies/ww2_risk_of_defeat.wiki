@@ -6,7 +6,7 @@ Click on the section you want to learn more about:
 
 Gameplay
 ---
-Beginning the Game
+[Beginning the Game](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Beginning-the-Game)
 
 Purchasing Units (Economy)
 
