@@ -1,0 +1,69 @@
+Welcome to the TripleA - WW2 RISK of Defeat wiki!
+
+This wiki will teach you the mechanics of RISK of Defeat. Some of these mechanics will overlap with regular TripleA and other games/maps you can download.
+
+Click on the section you want to learn more about:
+
+Gameplay
+---
+Beginning the Game
+
+Purchasing Units
+
+Politics (War and Alliances)
+
+Combat Move & Combat
+
+Non-Combat Move
+
+Unit Placement
+
+Winning the Game
+
+Ground Units
+---
+Infantry
+
+Marines
+
+Mechanized Infantry
+
+Armor (Tanks)
+
+Artillery
+
+AA Guns
+
+Air Units
+---
+Fighters
+
+Tactical Bombers
+
+Bombers (Strategic Bombers)
+
+Sea Units
+---
+Transport
+
+Submarine
+
+Destroyer
+
+Cruiser
+
+Battleship
+
+Carrier (Aircraft Carrier)
+
+Infrastructure
+---
+Minor Factory
+
+Major Factory
+
+Factory Upgrade
+
+Airfield
+
+Harbor
