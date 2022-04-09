@@ -4,6 +4,8 @@ Attack: 1 | Defense: 2 | Movement: 1
 
 Transport Cost: 5
 
+---
+
 Infantry are your basic ground unit. They're slow and better at defending than attacking. However, their cheap cost makes them excellent fodder to preserve your more expensive (and more powerful) units. They become more formidable when paired with Artillery.
 
 ## Marines ![marine](https://user-images.githubusercontent.com/19656239/162408395-4f5abc73-9e77-4b42-afb1-bbe3378f293f.png)
@@ -12,6 +14,8 @@ Attack: 1 | Defense: 2 | Movement: 1
 
 Transport Cost: 4
 
+---
+
 Marines are very similar to Infantry. However, they get a +1 bonus to Attack when they perform an Amphibious Attack (being unloaded onto enemy territory) and are the only units that can be transported on Battleships and Cruisers, making them slightly more expensive than regular Infantry.
 
 ## Mechanized Infantry ![mech_infantry](https://user-images.githubusercontent.com/19656239/162408553-f30905d5-49ce-4157-8f95-1dba50692e38.png)
@@ -19,6 +23,8 @@ Marines are very similar to Infantry. However, they get a +1 bonus to Attack whe
 Attack: 1 | Defense: 2 | Movement: 2
 
 Transport Cost: 6
+
+---
 
 Mechanized Infantry are also very similar to regular Infantry. Mechanized Infantry are faster than Infantry or Marines, and can "Blitz" if it is moved along with an Armor Unit.
 
@@ -30,6 +36,8 @@ Attack: 3 | Defense: 3 | Movement: 2
 
 Transport Cost: 6
 
+---
+
 Armor Units are the strongest Ground Units in the game, but also the most expensive Ground Units. They can Blitz with or without Mechanized Infantry, and provide "Combined Arms" support to Tactical Bombers, giving them +1 Attack.
 
 >Units that can Blitz are able to capture Undefended Enemy Territory (not Unclaimed Territory) and then immediately move to another territory in the Combat Move phase.
@@ -40,6 +48,8 @@ Attack: 2 | Defense: 2 | Movement: 1
 
 Transport Cost: 6
 
+---
+
 Artillery is good to pair with regular Infantry or Mechanized Infantry as both of those units gain a +1 Bonus to Attack when Artillery is with them. Marines do not get this bonus. 
 
 A wise General will spend 10 PU getting 2 Infantry and 1 Artillery rather than 3 Infantry or 1 Armor.
@@ -49,6 +59,8 @@ A wise General will spend 10 PU getting 2 Infantry and 1 Artillery rather than 3
 Attack: 0 | Defense: 0 | Movement: 1
 
 Transport Cost: 6
+
+---
 
 Looking at the AA Gun's statistics, you may think it AA Guns are useless. However, they have a special property that allows them to attack Aircraft before they have a chance to fight back.
 
