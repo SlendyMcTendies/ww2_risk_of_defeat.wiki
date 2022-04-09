@@ -58,12 +58,4 @@ Sea Units
 
 Infrastructure
 ---
-Minor Factory
-
-Major Factory
-
-Factory Upgrade
-
-Airfield
-
-Harbor
+[Factories, Harbours, and Airfields](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Factories,-Harbours,-and-Airfields)
