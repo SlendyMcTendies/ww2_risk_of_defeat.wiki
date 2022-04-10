@@ -2,7 +2,7 @@
 
 Attack: 0 | Defense: 0 | Movement: 2
 
-Transporting Capacity: 11
+Transporting Capacity: 10
 
 ---
 
@@ -54,11 +54,11 @@ Bombard: 3
 
 Blockade: 1
 
-Transporting Capacity: 4
+Transporting Capacity: 3
 
 ---
 
-Cruisers are the workhorses of naval combat. Being the first ship on this list specifically designed to transport Marines, they're also the first to include the ability to bombard shorelines during an Amphibious Assault.
+Cruisers are the workhorses of naval combat. They are best used when transporting Marines into combat due to their ability to bombard shorelines during an Amphibious Assault.
 
 ### -Naval Bombardments-
 
@@ -84,13 +84,13 @@ Bombard: 4
 
 Blockade: 1
 
-Transporting Capacity: 4
+Transporting Capacity: 3
 
 ---
 
 Battleships are the pinnacle of traditional warfare. Artificial, pilotable, metal islands carrying the largest artillery fielded in warfare using rudimentary computing and hand-calculated trajectories to hit their target.
 
-While this romanticized reminiscence of a bygone era of war will not reflect in TripleA or RISK of Defeat, Battleships are still a unit to be feared. Boasting the largest unmodified Attack and Defense stats in the game, and requiring two hits to bring down, they are not to be taken lightly.
+While this romanticized reminiscence of a bygone era of war is hard to appreciate in TripleA or RISK of Defeat, Battleships are still a unit to be feared. Boasting the largest unmodified Attack and Defense stats in the game, and requiring two hits to bring down, they are not to be taken lightly.
 
 Battleships are best used to support large fleets of smaller ships, allowing the massive guns to make quick work of the enemy fleet, and providing greater support to amphibious assaults.
 
