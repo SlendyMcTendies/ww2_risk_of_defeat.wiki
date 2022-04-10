@@ -2,27 +2,29 @@
 
 Attack: 1 | Defense: 2 | Movement: 1
 
-Transport Cost: 5
+Transport Cost: 3
 
 ---
 
 Infantry are your basic ground unit. They're slow and better at defending than attacking. However, their cheap cost makes them excellent fodder to preserve your more expensive (and more powerful) units. They become more formidable when paired with Artillery.
 
+Infantry can also be loaded into Bombers as Paratroopers! Send them behind enemy lines or quickly send reinforcements where they're needed most!
+
 ## Marines ![marine](https://user-images.githubusercontent.com/19656239/162408395-4f5abc73-9e77-4b42-afb1-bbe3378f293f.png)
 
 Attack: 1 | Defense: 2 | Movement: 1
 
-Transport Cost: 4
+Transport Cost: 3
 
 ---
 
-Marines are very similar to Infantry. However, they get a +1 bonus to Attack when they perform an Amphibious Attack (being unloaded onto enemy territory) and are the only units that can be transported on Battleships and Cruisers, making them slightly more expensive than regular Infantry.
+Marines are very similar to Infantry. However, they get a +1 bonus to Attack when they perform an Amphibious Attack (being unloaded onto enemy territory) and are the only units that can be transported on Battleships and Cruisers, making them slightly more expensive than regular Infantry. Marines cannot be used as Paratroopers.
 
 ## Mechanized Infantry ![mech_infantry](https://user-images.githubusercontent.com/19656239/162408553-f30905d5-49ce-4157-8f95-1dba50692e38.png)
 
 Attack: 1 | Defense: 2 | Movement: 2
 
-Transport Cost: 6
+Transport Cost: 5
 
 ---
 
@@ -46,7 +48,7 @@ Armor Units are the strongest Ground Units in the game, but also the most expens
 
 Attack: 2 | Defense: 2 | Movement: 1
 
-Transport Cost: 6
+Transport Cost: 5
 
 ---
 
@@ -62,7 +64,7 @@ Transport Cost: 6
 
 ---
 
-Looking at the AA Gun's statistics, you may think it AA Guns are useless. However, they have a special property that allows them to attack Aircraft before they have a chance to fight back.
+Looking at the AA Gun's statistics, you may think AA Guns are useless. However, they have a special property that allows them to attack Aircraft before they have a chance to fight back.
 
 AA Guns get to fire (roll) once per Aircraft that enters its territory, up to a maximum of 3 times per AA Gun. This means that 1 AA Gun can potentially shoot down up to 3 Aircraft, though that is unlikely. An AA Gun successfully shoots down an Aircraft on a roll of 1.
 
