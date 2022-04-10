@@ -42,8 +42,12 @@ Attack: 3 | Defense: 1 | Movement: 6
 
 Bombing Damage: 3-8
 
+Transporting Capacity: 6
+
 ---
 
 Bombers (Strategic Bombers) are best at crippling an enemy's economy and infrastructure. With the highest movement stat in the game, Bombers project force in a way no other unit can. On top of this, Bombers can target enemy Factories and cause large amounts of damage to them. However, they are unable to land on Carriers and require both an Airfield and Factory in the same territory to be deployed during Unit Placement.
+
+You can load 2 Infantry Units into Bombers to use as Paratroopers.
 
 >Bombers require a safe place to land at the end of every turn. Allied and Neutral Territory is acceptable. Carriers cannot support Bombers.
