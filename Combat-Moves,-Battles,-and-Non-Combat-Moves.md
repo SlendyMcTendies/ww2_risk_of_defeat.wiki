@@ -48,6 +48,8 @@ The flow of combat is as follows:
 * Defenders Fire (Roll)
 * Attackers Select Casualties
 * Remove Casualties
+* Attackers Decide to "Remain" (continue fighting) or "Retreat" (stop fighting)
+>This loop continues until one side loses all of their forces in that territory
 
 Attackers fire first so a 6-sided die is rolled for our Infantry unit. Let's say he's lucky and gets a 1. That means he hit the enemy! The defenders then select which casualties they take. 
 
@@ -57,7 +59,7 @@ Now the Defenders get to "return fire" and roll their own 6-sided die. Even thou
 
 If the Defender rolled a 1 or 2, then the Attacker's Infantry unit would also be removed at the end of the combat round and the Defender would technically win. Even though the Defender lost their unit, they still maintain control of the territory the unit was defending and can reinforce it as long as another enemy doesn't send units to the now undefended territory before the Defender's next turn.
 
-The combat flow gets more complicated when more units get involved.
+The combat flow gets more complicated when certain, special units get involved.
 
 ## Non-Combat Moves
 
