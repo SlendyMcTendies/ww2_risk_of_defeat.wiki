@@ -72,7 +72,7 @@ If there are 3 Cruisers, and 3 Marine Units are performing an amphibious assault
 
 If there are 3 Cruisers, and 2 Marine Units are performing an amphibious assault, there are 2 rolls for the Naval Bombardment (the same would occur for 2 Cruisers and 3 Marine Units).
 
-_Marine Units are note required for Naval Bombardments, they were simply the most practical example._
+_Marine Units are not required for Naval Bombardments, they were simply the most practical example._
 
 If the roll is equal to or lower than the warship's "Bombardment" stat, the warship hits the defending ground units. However, this does NOT function like a Submarine's "First Strike". The casualties of Naval Bombardments still get their opportunity to return fire at the attacking ground units!
 
