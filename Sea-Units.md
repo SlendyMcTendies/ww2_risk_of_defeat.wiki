@@ -108,7 +108,7 @@ Aircraft Carriers are the bridge between 20th and 21st century warfare. He who c
 
 While not particularly impressive on their own, Aircraft Carriers shine in their ability to act as mobile Airfields and Landing Zones for your aircraft. They can also scramble Fighters to defend nearby territories from enemy units. Carriers can support up to 3 Air Units comprising of Fighters and/or Tactical Bombers, as denoted by the "Carrier Capacity" stat.
 
-Carriers can survive 1 hit before being destroyed. If the Carrier is destroyed, the Air Units it was supporting will not longer have a safe place to land at the end of the turn and will be lost. Defend your Carriers!
+Carriers can survive 1 hit before being destroyed. If the Carrier is _**Damaged OR Destroyed**_, the Air Units it was supporting will not longer have a safe place to land at the end of the turn and will be lost. Defend your Carriers!
 
 Carriers require a Harbor AND a Factory on a single territory adjacent to a Sea Zone to be deployed.
 
