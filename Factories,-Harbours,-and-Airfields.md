@@ -35,7 +35,9 @@ Factories, Harbours, and Airfields can take damage from enemy Bombers and Tactic
 
 For each point of damage a building take, you are able to deploy 1 less unit from building until it is repaired. In the case of Harbours and Airfields, once either of those buildings has taken 3 or more damage, you cannot deploy any units from those buildings until they are repaired. Repairs cost 1PU per point of damage.
 
-_**You can place 2 buildings of the same type on a single territory, for a maximum of 6 buildings (2 Factories, 2 Airfields, and 2 Harbours).**_
+_**You can place 2 buildings of the same type on a single territory, for a maximum of 6 buildings (2 Factories, 2 Airfields, and 2 Harbours).**_ This will not increase the number of units you can deploy, this simply hardens the territory against Bombing Raids.
+
+The maximum number of units you may deploy to a territory is based on which building has the largest deployment capability. For example, if you have a Minor Factory and an Airfield/Harbour, you can deploy 5 Units (not 8). If you have a Major Factory or Factory Upgrade on a territory, you can deploy up to 9 Units regardless of how many other buildings exist on that territory.
 
 ### -Bombing Raids and Infrastructure Defenses (Anti-Air)-
 
