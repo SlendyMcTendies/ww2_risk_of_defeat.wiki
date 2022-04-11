@@ -3,13 +3,15 @@
 Factories dictate where you can deploy purchased Ground Units.
 
 _**Minor Factories**_ can deploy up to 3 Ground Units and can be placed on any territory you control during the Unit Placement phase.
->In RISK of Defeat, each player can build a maximum of 10 Minor Factories (for a total of 80 when all 8 player slots are filled)
+>In RISK of Defeat, each player can build a maximum of 10 Minor Factories
 
 _**Factory Upgrades**_ can deploy up to 9 Ground Units. However, Factory Upgrades can only be placed on territories that have a Minor Factory and the territory must generate 2 or more PU per turn.
->Factory Upgrades destroy the Minor Factory in the process, but effectively transform the Minor Factor into a Major Factory. Factory Upgrades are the only way to get a "Major Factory" on certain territories. Factory Upgrades are not limited
+>Factory Upgrades destroy the Minor Factory in the process, but effectively transform the Minor Factor into a Major Factory. Factory Upgrades are the only way to get a "Major Factory" on certain territories. Each player can build an unlimited number of Factory Upgrades.
 
 _**Major Factories**_ can deploy up to 9 Ground Units. However, Major Factories can only be placed on territories that generate 3 or more PU per turn.
->In RISK of Defeat, each player can build a maximum of 5 Major Factories (for a total of 40 when all 8 player slots are filled)
+>In RISK of Defeat, each player can build a maximum of 5 Major Factories
+
+Factory Upgrades and Major Factories downgrade to Minor Factories if their territory is captured by an enemy.
 
 ## Harbours ![harbour](https://user-images.githubusercontent.com/19656239/162554716-b149643e-2ee9-49c9-97bf-c8f014ebf35c.png)
 
@@ -35,8 +37,8 @@ For each point of damage a building take, you are able to deploy 1 less unit fro
 
 _**You can place 2 buildings of the same type on a single territory, for a maximum of 6 buildings (2 Factories, 2 Airfields, and 2 Harbours).**_
 
-### -Infrastructure Defenses (Anti-Air)-
+### -Bombing Raids and Infrastructure Defenses (Anti-Air)-
 
-Factories, Harbors, and Airfields have AA capabilities, but they are only activated during bombing raids against them by the enemy.
+Factories, Harbors, and Airfields have AA capabilities, but they are only activated during Bombing Raids against them by the enemy. Bombing Raids specifically target your infrastructure, not your units. You won't lose control of your territory as a direct result of Bombing Raids.
 
 Buildings fire (roll) once per aircraft attacking it, no matter how many aircraft there are, similar to AA Guns. However, AA Guns will add an additional layer of protection to your infrastructure.
