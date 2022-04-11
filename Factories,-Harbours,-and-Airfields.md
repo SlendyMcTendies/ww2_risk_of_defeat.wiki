@@ -29,6 +29,10 @@ Airfields also increase the Movement of allied Air Units by 1 if the unit starts
 Airfields can also Scramble Fighters to adjacent territories or sea zones to repel or intercept enemies.
 >Players can each build a maximum of 5 Airfields
 
+### -Deployment Limits-
+
+The maximum number of units you may deploy to a territory is based on which building has the largest deployment capability. For example, if you have a Minor Factory and an Airfield/Harbour, you can deploy up to 5 Units (not 8). If you have a Major Factory or Factory Upgrade on a territory, you can deploy up to 9 Units regardless of how many other buildings exist on that territory. _(Might change in upcoming versions)_
+
 ## Infrastructure Damage & Repairs ![factory_major_hit](https://user-images.githubusercontent.com/19656239/162555377-c6898542-6d94-4a49-8744-ad8c63f0e890.png) ![airfield_hit](https://user-images.githubusercontent.com/19656239/162555381-129fe4a5-b37e-493e-befe-c55ef76caf58.png) ![harbour_hit](https://user-images.githubusercontent.com/19656239/162555385-f216197f-4197-4dec-a492-2ea07e9d0091.png)
 
 Factories, Harbours, and Airfields can take damage from enemy Bombers and Tactical Bombers. Infrastructure cannot be destroyed, but they can be disabled. Minor Factories, Harbours, Airfields can take up to 6 damage. Factory Upgrades and Major Factories can take up to 18 damage.
@@ -36,8 +40,6 @@ Factories, Harbours, and Airfields can take damage from enemy Bombers and Tactic
 For each point of damage a building take, you are able to deploy 1 less unit from building until it is repaired. In the case of Harbours and Airfields, once either of those buildings has taken 3 or more damage, you cannot deploy any units from those buildings until they are repaired. Repairs cost 1PU per point of damage.
 
 _**You can place 2 buildings of the same type on a single territory, for a maximum of 6 buildings (2 Factories, 2 Airfields, and 2 Harbours).**_ This will not increase the number of units you can deploy, this simply hardens the territory against Bombing Raids.
-
-The maximum number of units you may deploy to a territory is based on which building has the largest deployment capability. For example, if you have a Minor Factory and an Airfield/Harbour, you can deploy 5 Units (not 8). If you have a Major Factory or Factory Upgrade on a territory, you can deploy up to 9 Units regardless of how many other buildings exist on that territory.
 
 ### -Bombing Raids and Infrastructure Defenses (Anti-Air)-
 
