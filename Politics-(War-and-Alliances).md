@@ -20,10 +20,11 @@ Declaring War costs 1 Influence, Offering a Ceasefire costs 2 Influence, and Off
 
 Three surrender options will be available in a future update:
 * Military Surrender - Surrender to a player you are at war with. This will transfer all of your units and territories to the player you surrender to.
-* Allied Surrender - Surrender your units and territories to an Ally. (This option will be unavailable if you are at war with ANY player.)
+* Transfer Ownership - Transfer ownership of your units and territories to an Ally. (This option will be unavailable if you are at war with ANY player.)
 * Total Surrender - Removes all units you control from the board and all territories you control will become "unclaimed" territory. (This option is unavailable if you are at war with, or allied with, ANY player.)
 
-Surrendering will not cost Influence and will have a confirmation dialogue to prevent accidental surrenders. The restrictions on when certain surrender types are available is intended to prevent abusing the surrender system to spoil an opponent's victory over a player.
+Surrendering will not cost Influence and will have a confirmation dialogue to prevent accidental surrenders. The restrictions on when certain surrender types are available is intended to prevent abusing the surrender system to spoil an opponent's victory over a player. (IE: Performing a Total Surrender or Transfer Ownership in order to rob a player of resources they would have otherwise acquired.)
+>In the case of a player being at war with multiple opponents, then it simply boils down to who the surrendering player wishes to surrender to. While this may seem to defeat the purpose of restricting the other surrender types, this will either make the game more interesting and competitive or bring the game to its inevitable conclusion more swiftly so that another game can be started.
 
 ---
 
