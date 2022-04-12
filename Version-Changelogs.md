@@ -3,9 +3,13 @@
 ## Bug Fixes
 (None)
 
-## New Features
-* Surrender Options
+## Planned Features/Balance Changes
+* Surrender System
 * Aircraft Carriers can deploy new Air Units (Fighters only; 1 per Turn per Aircraft Carrier)
+* Add Bunker Unit
+* AA Guns will fire once per round, but can fire every round instead of only on the first round. 
+* The number of AA Guns will determine how many AA Gun rolls there are instead of being based on the number of Aircraft attacking.
+* AA Guns will have a Transport Cost of 5 instead of 6
 
 ## Other Changes
 * Changelog removed from game ".xml" and "notes.html" files
