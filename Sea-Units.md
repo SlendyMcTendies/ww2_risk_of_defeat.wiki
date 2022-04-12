@@ -44,7 +44,7 @@ Blockade: 1
 
 Destroyers are designed for one thing: hunting Submarines. Destroyers have a special property which completely negates a Submarine's stealth advantages. When your ships have at least one Destroyer among them, Submarines lose their ability to "First Strike" and cannot evade combat by submerging.
 
-Destroyers also prevent Submarines from moving through the Sea Zone without engaging the Destroyer, forcing the Submarine to take a different route or preventing its movement entirely.
+Destroyers also prevent Submarines from moving through the Sea Zone the Destroyer is occupying without engaging the Destroyer, forcing the Submarine to take a different route or preventing its movement entirely.
 
 ## Cruiser ![cruiser](https://user-images.githubusercontent.com/19656239/162517760-80b64c2f-2e18-429c-adcf-28a4a27aff4e.png)
 
@@ -88,7 +88,7 @@ Transporting Capacity: 3
 
 ---
 
-Battleships are the pinnacle of traditional warfare. Artificial, pilotable, metal islands carrying the largest artillery fielded in warfare using rudimentary computing and hand-calculated trajectories to hit their target.
+Battleships are the pinnacle of traditional warfare. Artificial, pilotable, metal islands carrying the largest artillery ever seen while using rudimentary computing and hand-calculated trajectories to hit their target.
 
 While this romanticized reminiscence of a bygone era of war is hard to appreciate in TripleA or RISK of Defeat, Battleships are still a unit to be feared. Boasting the largest unmodified Attack and Defense stats in the game, and requiring two hits to bring down, they are not to be taken lightly.
 
