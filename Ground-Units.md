@@ -54,8 +54,6 @@ Transport Cost: 5
 
 Artillery is good to pair with regular Infantry or Mechanized Infantry as both of those units gain a +1 Bonus to Attack when Artillery is with them. Marines do not get this bonus. 
 
->A wise General will spend 10 PU getting 2 Infantry and 1 Artillery rather than 3 Infantry or 1 Armor.
-
 ## AA Gun ![aaGun](https://user-images.githubusercontent.com/19656239/162413140-230cb86b-b340-4723-860c-cc7f18740824.png)
 
 Attack: 0 | Defense: 0 | Movement: 1
