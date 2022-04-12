@@ -7,6 +7,9 @@
 * Surrender Options
 * Aircraft Carriers can deploy new Air Units (Fighters only; 1 per Turn per Aircraft Carrier)
 
+## Other Changes
+* Changelog removed from game ".xml" and "notes.html" files
+
 ---
 
 # 0.1.1
@@ -42,6 +45,27 @@ _First "Official" BETA Version_
 * Transport ship Transporting Capacity reduced from 11 to 10
 * Battleship and Cruiser Transporting Capacity reduced from 4 to 3
 
+---
+
 # 0.1.0
 
-(To Be Updated)
+## Bug Fixes
+* Fixed many political message and button errors.
+* Fixed Carriers, Battleships, and Bombers not being buildable with Factory Upgrade buildings.
+* Fixed missing Continent color on Szechwan.
+
+## New Features
+_(None)_
+
+## Balance Changes
+* East, Central, and Western United States territories generate 6 PU each instead of 20, 12, and 10.
+* Airfield maximum Scramble increased to 5.
+* Carriers can now support 3 Air Units instead of 2.
+* Carrier Maximum Scramble increased to 2.
+* Tactical Bombers can no longer Scramble.
+* Airfield and Harbor maximum unit production increased to 5.
+* Maximum number of Factories, Airfields, and Harbors per territory increased to 2.
+* AA Guns are not longer AA guns for Combat Only.
+
+## Other Changes
+Removed useless Map Options.
