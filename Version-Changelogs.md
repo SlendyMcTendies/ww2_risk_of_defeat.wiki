@@ -1,4 +1,4 @@
-# 0.1.2
+# 0.1.2 (Unreleased)
 
 ## Bug Fixes
 (None)
@@ -10,6 +10,7 @@
 ---
 
 # 0.1.1
+_First "Official" BETA Version_
 
 ## New Features
 
@@ -23,15 +24,15 @@
 * Offering an Alliance and Breaking an Alliance costs 3 Influence
 
 ### Paratroopers
-* Infantry (NOT Marines) can be loaded into Bombers to infiltrate deep into enemy Territory, or to join battle from far away.
->Bombers have a Transport Capacity of 6.
+* Infantry (NOT Marines) can be loaded into Bombers to infiltrate deep into enemy territory, or to join battle from far away.
+>Bombers have a Transporting Capacity of 6.
 
 ## Balance Changes
 * Changed starting units to 10 Infantry.
-* Limited the number of Factories, Harbours, and Airfields each player can built per game
+* Limited the number of Factories, Harbours, and Airfields each player can build per game
 * Minor Factory: 10
 * Major Factory: 5
-* Factory Upgrades are not limited
+>_Factory Upgrades are not limited_
 * Harbour: 5
 * Airfield: 5
 * Infantry Transport Cost reduced from 5 to 3
@@ -40,3 +41,7 @@
 * Artillery Transport Cost reduced from 6 to 5
 * Transport ship Transporting Capacity reduced from 11 to 10
 * Battleship and Cruiser Transporting Capacity reduced from 4 to 3
+
+# 0.1.0
+
+(To Be Updated)
