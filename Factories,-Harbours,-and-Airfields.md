@@ -17,14 +17,14 @@ Factory Upgrades and Major Factories downgrade to Minor Factories if their terri
 
 Harbours dictate where you can deploy purchased Sea Units. You can deploy up to 5 Sea Units per Harbour in adjacent Sea Zones.
 
-Harbours also increase the Movement of allied Sea Units by 1 if the unit starts within, or passes through, a Sea Zone that is adjacent to a Harbour's territory.
+Harbours also increase the Movement of allied Sea Units by 1 if the unit starts within a Sea Zone that is adjacent to a Harbour's territory.
 >Players can each build a maximum of 5 Harbours
 
 ## Airfields ![airfield](https://user-images.githubusercontent.com/19656239/162554724-5e10fc50-9dc3-45c5-88a0-9e0010d4814b.png)
 
 Airfields dictate where you can deploy Air Units. You can deploy up to 5 Air Units per Airfield.
 
-Airfields also increase the Movement of allied Air Units by 1 if the unit starts within, or passes through, the Airfield's territory.
+Airfields also increase the Movement of allied Air Units by 1 if the unit starts within the Airfield's territory.
 
 Airfields can also Scramble Fighters to adjacent territories or sea zones to repel or intercept enemies.
 >Players can each build a maximum of 5 Airfields
