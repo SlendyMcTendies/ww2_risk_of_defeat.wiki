@@ -16,10 +16,12 @@
 * Infrastructure repairs now cost 2 PU per damage taken, meaning buildings must effectively be "re-purchased" if at maximum damage.
 * Added Sea Zones 78, 93, 113, 116, and 123 as Blockade Zones
 * Naval Units may not Non-Combat Move into Enemy Controlled waters anymore (Submarines should still be the exception)
+* "MaxOperationalDamage" lines added for Factories; Values equal to half of max damage
 
 
 ## Other Changes
 * Changelog removed from game ".xml" and "notes.html" files
+* Updated "Disabled" Infrastructure Icons
 
 ---
 
