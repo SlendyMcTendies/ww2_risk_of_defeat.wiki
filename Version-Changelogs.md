@@ -10,7 +10,9 @@
 * * Tactical Bombers deal 1-2 damage each
 * * Bombers deal 2-3 damage each
 * Minor Factories now have 15 HP and can deploy up to 7 Units
-* Major Factories and Upgraded Factories now have 30 HP and can deploy up to 15 Units
+* Upgraded Factories now have 20 HP and can deploy up to 10 Units
+* Upgraded Factories now cost 20 PU instead of 40
+* Major Factories now have 30 HP and can deploy up to 15 Units
 * Harbors and Airfields now have 20 HP and can deploy up to 10 Units
 * Harbors and Airfields now cost 40 PU to build instead of 20
 * Infrastructure repairs now cost 2 PU per damage taken, meaning buildings must effectively be "re-purchased" if at maximum damage.
