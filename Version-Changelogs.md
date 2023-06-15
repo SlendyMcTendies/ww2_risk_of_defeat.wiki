@@ -14,7 +14,6 @@
 * Harbors and Airfields now have 20 HP and can deploy up to 10 Units
 * Harbors and Airfields now cost 40 PU to build instead of 20
 * Infrastructure repairs now cost 2 PU per damage taken, meaning buildings must effectively be "re-purchased" if at maximum damage.
-* Infrastructure no longer has built-in AA defenses
 * Added Sea Zones 78, 93, 113, 116, and 123 as Blockade Zones
 * Naval Units may not Non-Combat Move into Enemy Controlled waters anymore (Submarines should still be the exception)
 
