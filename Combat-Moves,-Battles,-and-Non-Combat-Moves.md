@@ -2,7 +2,7 @@
 
 Combat Moves are the "Bread and Butter" of TripleA and RISK of Defeat. During this phase, your units can move across the map to fight your enemies and claim their territory. If the territory is unclaimed or undefended, your units will claim that territory without any bloodshed.
 
-When units fight in TripleA and RISK of Defeat, dice are rolled to determine the outcome. We'll go more in depth shortly, but the primary things to remember are that the dice are "6-sided", meaning the lowest result is 1 and the highest result is 6, each unit gets one roll during combat. However, unlike RISK, you want low rolls instead of high rolls.
+When units fight in TripleA and RISK of Defeat, dice are rolled to determine the outcome. We'll go more in depth shortly, but the primary things to remember are that the dice are "6-sided", meaning the lowest result is 1 and the highest result is 6, each unit gets one roll during combat. However, unlike RISK, you want lower rolls instead of higher rolls (ie: 1 is better than 2). Continue reading for this to make sense.
 
 ## Primary Statistics
 
