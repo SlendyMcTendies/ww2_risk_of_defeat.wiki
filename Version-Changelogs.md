@@ -3,13 +3,21 @@
 ## Bug Fixes
 (None)
 
-## Planned Features/Balance Changes
-* Surrender System
-* Aircraft Carriers can deploy new Air Units (Fighters only; 1 per Turn per Aircraft Carrier)
-* Add Bunker Unit
-* AA Guns will fire once per round, but can fire every round instead of only on the first round. 
-* The number of AA Guns will determine how many AA Gun rolls there are instead of being based on the number of Aircraft attacking.
-* AA Guns will have a Transport Cost of 5 instead of 6
+## Balance Changes
+* AA Guns now have a Transport Cost of 5 instead of 6
+* AA Guns now restrict Enemy Aircraft movement over their own territory
+* Bombers and Tactical Bombers have had their raiding damage halved:
+* * Tactical Bombers deal 1-2 damage each
+* * Bombers deal 2-3 damage each
+* Minor Factories now have 15 HP and can deploy up to 7 Units
+* Major Factories and Upgraded Factories now have 30 HP and can deploy up to 15 Units
+* Harbors and Airfields now have 20 HP and can deploy up to 10 Units
+* Harbors and Airfields now cost 40 PU to build instead of 20
+* Infrastructure repairs now cost 2 PU per damage taken, meaning buildings must effectively be "re-purchased" if at maximum damage.
+* Infrastructure no longer has built-in AA defenses
+* Added Sea Zones 78, 93, 113, 116, and 123 as Blockade Zones
+* Naval Units may not Non-Combat Move into Enemy Controlled waters anymore (Submarines should still be the exception)
+
 
 ## Other Changes
 * Changelog removed from game ".xml" and "notes.html" files
