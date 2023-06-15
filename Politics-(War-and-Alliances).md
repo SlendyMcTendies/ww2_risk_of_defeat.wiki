@@ -8,7 +8,7 @@ Players are given 3 Influence points to use on their turn. Players will always h
 
 There are a total of three Political Stances and four Political Actions available to you depending on your Political Stance with the other player.
 
-* While your Political Stance is "Neutrality" - you can either _**Offer Alliance**_ to a player or _**Declare War**_ on a player. If you Offer Alliance, the other player must accept the proposal. Declarations of War cannot be rejected.
+* While your Political Stance is "Neutrality" - you can either _**Offer Alliance**_ to a player or _**Declare War**_ on a player. If you Offer Alliance, the other player must accept the proposal for the alliance to be formed. Declarations of War cannot be rejected.
 * While your Political Stance is "War" - you can _**Offer Ceasefire**_ to the other player, which will return your Political Stance to "Neutrality" if the other player accepts.
 * While your Political Stance is "Allied" - you can _**Break Alliance**_ which will immediately return your Political Stance to "Neutrality" with that player.
 
