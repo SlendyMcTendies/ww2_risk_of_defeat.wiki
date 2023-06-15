@@ -4,24 +4,29 @@
 Factories dictate where you can deploy purchased Ground Units.
 
 ![factory_minor](https://user-images.githubusercontent.com/19656239/162553545-9d77c2c6-1fb9-4fb0-be4b-ecbcc959feec.png)_**Minor Factories**_ can deploy up to 7 Ground Units and can be placed on any territory you control during the Unit Placement phase.
+
 Minor Factories cost 20PU.
 >In RISK of Defeat, each player can build a maximum of 10 Minor Factories
 
 ![factory_major](https://user-images.githubusercontent.com/19656239/162553556-adaa28e9-d8d7-4203-a5a6-3645516e29e0.png)_**Factory Upgrades**_ (also known as "Medium" factories) can deploy up to 10 Ground Units. However, Factory Upgrades can only be placed on territories that have a Minor Factory and the territory must generate 2 or more PU per turn.
+
 Factory Upgrades cost 20PU.
 >As the name implies, Factory Upgrades destroy the Minor Factory in the process. Each player can build an unlimited number of Factory Upgrades.
 
 ![factory_major](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/assets/19656239/6b619951-c8c0-4bb6-b282-8e4ddb8430e8)_**Major Factories**_ can deploy up to 15 Ground Units. However, Major Factories can only be placed on territories that generate 3 or more PU per turn.
+
 Major Factories cost 60PU.
 >In RISK of Defeat, each player can build a maximum of 5 Major Factories
 
-Factory Upgrades and Major Factories downgrade to Minor Factories if their territory is captured by an enemy.
+>Factory Upgrades and Major Factories downgrade to Minor Factories if their territory is captured by an enemy.
 
 ## Harbours ![harbour](https://user-images.githubusercontent.com/19656239/162554716-b149643e-2ee9-49c9-97bf-c8f014ebf35c.png)
 
 Harbours dictate where you can deploy purchased Sea Units. You can deploy up to 10 Sea Units per Harbour in adjacent Sea Zones.
 
 Harbours also increase the Movement of allied Sea Units by 1 if the unit starts within a Sea Zone that is adjacent to a Harbour's territory.
+
+Harbours cost 40PU.
 >Players can each build a maximum of 5 Harbours
 
 ## Airfields ![airfield](https://user-images.githubusercontent.com/19656239/162554724-5e10fc50-9dc3-45c5-88a0-9e0010d4814b.png)
@@ -31,6 +36,8 @@ Airfields dictate where you can deploy Air Units. You can deploy up to 10 Air Un
 Airfields also increase the Movement of allied Air Units by 1 if the unit starts within the Airfield's territory.
 
 Airfields can also Scramble Fighters to adjacent territories or sea zones to repel or intercept enemies.
+
+Airfields cost 40PU.
 >Players can each build a maximum of 5 Airfields
 
 ### -Deployment Limits & Combined Infrastructure-
