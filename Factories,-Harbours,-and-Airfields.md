@@ -46,7 +46,8 @@ The maximum number of units you may deploy to a territory is based on which buil
 
 Some units require multiple buildings to be present on one territory in order to be deployed. Bombers require any Factory plus and Airfield, while Carriers and Battleships require any Factory plus a Harbor.
 
-## Infrastructure Damage & Repairs ![factory_major_hit](https://user-images.githubusercontent.com/19656239/162555377-c6898542-6d94-4a49-8744-ad8c63f0e890.png) ![airfield_hit](https://user-images.githubusercontent.com/19656239/162555381-129fe4a5-b37e-493e-befe-c55ef76caf58.png) ![harbour_hit](https://user-images.githubusercontent.com/19656239/162555385-f216197f-4197-4dec-a492-2ea07e9d0091.png)
+## Infrastructure Damage & Repairs ![factory_major_hit](https://user-images.githubusercontent.com/19656239/162555377-c6898542-6d94-4a49-8744-ad8c63f0e890.png) ![airfield_hit](https://user-images.githubusercontent.com/19656239/162555381-129fe4a5-b37e-493e-befe-c55ef76caf58.png) ![harbour_hit](https://user-images.githubusercontent.com/19656239/162555385-f216197f-4197-4dec-a492-2ea07e9d0091.png) ![factory_upgrade_disabled](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/assets/19656239/a56577e6-2c9d-4272-bdef-b8a6a074f566) ![airfield_disabled](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/assets/19656239/bb87cfe7-f95b-4d58-b1bf-901c9a5d505c) ![harbour_disabled](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/assets/19656239/3401f32a-c2ea-4c40-b8d9-1f3d3abcc6e1)
+
 
 Factories, Harbours, and Airfields can take damage from enemy Bombers and Tactical Bombers. Infrastructure cannot be "destroyed", but they can be disabled - which is almost the same thing. Disabled buildings no longer give you their benefits, meaning a disabled Airfield prevents you from deploying any air units (unless you have a second airfield on that territory).
 
