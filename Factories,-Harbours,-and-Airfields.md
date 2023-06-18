@@ -35,7 +35,7 @@ Airfields dictate where you can deploy Air Units. You can deploy up to 10 Air Un
 
 Airfields also increase the Movement of allied Air Units by 1 if the unit starts within the Airfield's territory.
 
-Airfields can also Scramble Fighters to adjacent territories or sea zones to repel or intercept enemies.
+Airfields can also Scramble Fighters and/or Tactical Bombers to adjacent territories or sea zones to repel or intercept enemies.
 
 Airfields cost 40PU.
 >Players can each build a maximum of 5 Airfields
