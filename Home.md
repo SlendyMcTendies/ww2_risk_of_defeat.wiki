@@ -26,7 +26,7 @@ Ground Units
 
 [Mechanized Infantry](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Ground-Units#mechanized-infantry-)
 
-[Armour](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Ground-Units#armour-)
+[Armor](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Ground-Units#armor-)
 
 [Artillery](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Ground-Units#artillery-)
 
@@ -58,4 +58,4 @@ Sea Units
 
 Infrastructure
 ---
-[Factories, Harbours, and Airfields](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Factories,-Harbours,-and-Airfields)
+[Factories, Harbors, and Airfields](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Factories,-Harbors,-and-Airfields)
