@@ -1,14 +1,34 @@
-# 0.1.2 (Unreleased)
+# 0.1.2
 
 ## Bug Fixes
-(None)
+* AA Guns no longer get a "flyover" shot at aircraft attacking their territory
 
 ## Balance Changes
+
+### AA Guns
+* AA Guns now actually behave like AA Guns ("isAA"=True line added)
 * AA Guns now have a Transport Cost of 5 instead of 6
-* AA Guns now restrict Enemy Aircraft movement over their own territory
-* Bombers and Tactical Bombers have had their raiding damage halved:
-* * Tactical Bombers deal 1-2 damage each
-* * Bombers deal 2-3 damage each
+* "Low Luck" is now applied to AA Guns
+* AA Guns fire only once per unit instead of up to three times per unit (due to Low Luck implementation)
+> See updated AA Gun section for more details
+
+### Aircraft
+* Bombers and Tactical Bombers have had their raiding damage drastically reduced:
+* * Tactical Bombers deal 1-2 damage each instead of 1-6
+* * Bombers deal 2-3 damage each instead of 3-8 
+
+* Fighter and Tactical Bomber Movement is now 3 instead of 4
+* Fighter Defense is now 3 instead of 4
+
+* Bomber Movement is now 5 instead of 6
+* Bomber Air Attack is now 0
+* Bomber Air Defense is now 1
+
+* Tactical Bomber Defense is now 2 instead of 3
+* Tactical Bomber Air Defense is now 1
+* Tactical Bombers now provide "Combined Arms" Support to Artillery, boosting Attack by 1
+
+### Infrastructure
 * Minor Factories now have 15 HP and can deploy up to 7 Units
 * Upgraded Factories now have 20 HP and can deploy up to 10 Units
 * Upgraded Factories now cost 20 PU instead of 40
@@ -16,15 +36,25 @@
 * Harbors and Airfields now have 20 HP and can deploy up to 10 Units
 * Harbors and Airfields now cost 40 PU to build instead of 20
 * Infrastructure repairs now cost 2 PU per damage taken, meaning buildings must effectively be "re-purchased" if at maximum damage.
-* Added Sea Zones 78, 93, 113, 116, and 123 as Blockade Zones
-* Naval Units may not Non-Combat Move into Enemy Controlled waters anymore (Submarines should still be the exception)
-* "MaxOperationalDamage" lines added for Factories; Values equal to half of max damage
+* All buildings are now disabled when beyond 50% max damage
+* AA capabilities removed
 
+### Combined Arms/Support Bonuses
+* Artillery provides attack AND defense bonuses to Infantry and Mechanized Infantry
+* Tactical Bombers now provide Combined Arms support to Artillery (+1 Attack & Defense)
+* Tactical Bombers no longer receive +1 Attack from Armour
+
+### Misc. Balance Changes
+* Sea Zones 78, 93, 113, 116, and 123 are now Blockade Zones
+* Naval Units may not Non-Combat Move into or through Enemy Controlled Sea Zones anymore (Submarines should still be the exception)
 
 ## Other Changes
 * Changelog removed from game ".xml" and "notes.html" files
 * Updated "Disabled" Infrastructure Icons
 * Removed "none" player (will no longer show up on Politics screen)
+
+## Notes
+With the hard-coded AA Gun mechanics in TripleA's engine, aircraft had an incredibly easy time knocking out infrastructure while taking effectively 0 losses by abusing the use of "Micro Raids". Micro Raids are still possible but are not nearly as devastating and are far riskier to persistently perform. Taking out infrastructure now requires a more coordinated effort by aircraft and attackers must expect to sustain losses in return.
 
 ---
 
