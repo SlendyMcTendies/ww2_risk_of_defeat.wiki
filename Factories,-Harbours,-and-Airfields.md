@@ -61,8 +61,8 @@ For each point of damage a building take, you are able to deploy 1 less unit fro
 
 _**You can place 2 buildings of the same type on a single territory, for a maximum of 6 buildings (2 Factories, 2 Airfields, and 2 Harbours).**_ This will not increase the number of units you can deploy, this simply hardens the territory against Bombing Raids by giving you "backup" infrastructure.
 
-### -Bombing Raids and Infrastructure AA-
+### -Bombing Raids-
 
-Factories, Harbors, and Airfields have built-in AA guns, but they are only activated during Bombing Raids against them by the enemy. Bombing Raids specifically target your infrastructure, not your units. You won't lose control of your territory as a direct result of Bombing Raids.
+Bombing Raids are attacks against an enemy's buildings. Unlike normal attacks, you don't kill enemy units and you cannot "destroy" your enemy's buildings. You also cannot capture territory as a direct result of Bombing Raids. The only units that can perform a Bombing Raid are Tactical Bombers (against Harbours and Airfields only) and Bombers. 
 
-Buildings fire (roll) once per aircraft attacking it, no matter how many aircraft there are, similar to AA Guns. However, AA Guns will add an additional layer of protection to your infrastructure.
+Your buildings do not have any built-in Anti-Air protection, so make sure to build some AA Guns to protect them if you suspect that the enemy is planning to bomb you!
