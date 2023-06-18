@@ -27,16 +27,20 @@ Once the final territory has been claimed, the player first in line (based on th
 
 The full sequence of play for a game is as follows:
 
->Game Starts
+***
+
+### Game Starts
 * Territory Claim (Beginning of Game Only)
 
->Player's Turn Starts
-* Purchase Units
+### Player's Turn Starts
+* Purchase Units/Building
 * Politics
 * Combat Move
 * Battle
 * Non-Combat Move
-* Place Units
->Player's Turn Finishes
+* Place Purchased Units/Buildings
+### Player's Turn Finishes, Start Next Player's Turn
+
+***
 
 Players take turns involving the 6 phases outlined above until a Victory Condition is met.
