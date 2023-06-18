@@ -24,6 +24,7 @@
 ## Other Changes
 * Changelog removed from game ".xml" and "notes.html" files
 * Updated "Disabled" Infrastructure Icons
+* Removed "none" player (will no longer show up on Politics screen)
 
 ---
 
