@@ -66,14 +66,14 @@ Transport Cost: 5
 
 Looking at the AA Gun's statistics, you may think AA Guns are useless. However, they have a special property that allows them to attack Aircraft before they have a chance to fight back.
 
-AA Guns get to fire (roll) before any aircraft deal damage to anything. However, AA Guns damage is calculated/rolled differently from other units. AA have "Low Luck" mechanics, meaning that luck is less of a factor for AA Guns. I have done my best to explain how this works:
+Similar to Submarines, AA Guns get the "First Strike" on enemy aircraft. This means any aircraft shot down by your AA guns do not get to shoot back. However, AA Gun damage is calculated/rolled differently from other units. AA have "Low Luck" mechanics, meaning that luck is less of a factor for AA Guns. I have done my best to explain how this works:
 
-Each AA Gun can "fire" once at an enemy aircraft and the maximum number of times all of your AA Guns in a specific territory can "fire" is equal to the number of Enemy Aircraft OR the number of AA Guns you have on that territory, whichever is LOWER. For every 6 times your AA Guns "fire", you are given an automatic hit, and any remainder shots are rolled against to see if you get an extra hit.
+Each AA Gun can "fire" once at enemy aircraft and the maximum number of times all of your AA Guns can "fire" is equal to the number of AA Guns you have in that territory. For every 6 AA Guns in a territory, you are given an automatic hit. Any remainder is rolled against to see if you get an extra hit.
 
 For example: 
-* If your AA Guns fire 8 times, you get one hit, then roll one die. If that die is 2 or lower, you get another hit. 
-* If your AA Guns fire exactly 6 times, you only get 1 hit and no roll.
-* If your AA Guns fire less than 6 times, you roll against the number of shots taken (ie: 5 shots means any roll of 5 or lower hits) to hit.
+* If you have 8 AA Guns, you get one hit, then roll one die. If that die is 2 or lower, you get another hit. (8 / 6 = 1 R2)
+* If you have 6 AA Guns, you always get one hit. (6 / 6 = 1)
+* If you have less than 6 AA Guns, you roll against the number of AA Guns present to hit (ie: 5 guns means any roll of 5 or lower hits). (5 / 6 = 0 R5)
  
 
 AA Guns are meant to be an initial screen against Aircraft and to discourage Bombing Raids on your Infrastructure. AA Guns will also fire at passing Enemy Aircraft, not just aircraft attacking their territory! Build that AA network!
