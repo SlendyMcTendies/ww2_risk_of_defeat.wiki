@@ -29,17 +29,18 @@ The full sequence of play for a game is as follows:
 
 ***
 
-### Game Starts
+**---Game Starts---**
 * Territory Claim (Beginning of Game Only)
 
-### Player's Turn Starts
+**---Player's Turn Starts---**
 * Purchase Units/Building
 * Politics
 * Combat Move
 * Battle
 * Non-Combat Move
 * Place Purchased Units/Buildings
-### Player's Turn Finishes, Start Next Player's Turn
+
+**---Player's Turn Finishes, Start Next Player's Turn---**
 
 ***
 
