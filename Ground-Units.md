@@ -64,7 +64,7 @@ Transport Cost: 5
 
 ---
 
-AA Guns are exclusively a defensive unit. However, 
+AA Guns are exclusively a defensive unit. However, Armor and Sea Units are immune to AA Guns!
 
 Similar to Submarines, AA Guns get the "First Strike" on enemy aircraft. This means any aircraft shot down by your AA guns do not get to shoot back. However, AA Gun damage is calculated/rolled differently from other units. AA have "Low Luck" mechanics, meaning that luck is less of a factor for AA Guns. I have done my best to explain how this works:
 
