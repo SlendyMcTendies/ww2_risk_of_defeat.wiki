@@ -10,7 +10,7 @@ Carrier Cost: 1
 
 ---
 
-Fighters are the quintessential air unit for any military and are vital for both offense and defense. Fighters can be Scrambled from nearby Airfields or Carriers to defend territory from any threats.
+Fighters are the quintessential air unit for any military and are vital for both offense and defense, and are designed to fight off enemy aircraft (hence the name). Fighters can be Scrambled from nearby Airfields or Carriers to defend territory from any threats.
 
 Fighters also provide "Combined Arms" support to Tactical Bombers, giving them +1 Attack.
 
