@@ -28,11 +28,11 @@ Transport Cost: 5
 
 ---
 
-Mechanized Infantry are also very similar to regular Infantry. Mechanized Infantry are faster than Infantry or Marines, and can "Blitz" if it is moved along with an Armour Unit. Mechanized Infantry also gain +1 Attack & Defense when paired with Armour!
+Mechanized Infantry are also very similar to regular Infantry. Mechanized Infantry are faster than Infantry or Marines, and can "Blitz" if it is moved along with an Armor Unit. Mechanized Infantry also gain +1 Attack & Defense when paired with Armor!
 
 >Units that can Blitz are able to capture Undefended Enemy Territory (not Unclaimed Territory) and then immediately move to another territory in the Combat Move phase.
 
-## Armour ![armour](https://user-images.githubusercontent.com/19656239/162410825-e92213e8-16f8-4e17-829b-d852880b6dce.png)
+## Armor ![armour](https://user-images.githubusercontent.com/19656239/162410825-e92213e8-16f8-4e17-829b-d852880b6dce.png)
 
 Attack: 3 | Defense: 3 | Movement: 2
 
@@ -64,7 +64,7 @@ Transport Cost: 5
 
 ---
 
-AA Guns are exclusively a defensive unit.
+AA Guns are exclusively a defensive unit. However, 
 
 Similar to Submarines, AA Guns get the "First Strike" on enemy aircraft. This means any aircraft shot down by your AA guns do not get to shoot back. However, AA Gun damage is calculated/rolled differently from other units. AA have "Low Luck" mechanics, meaning that luck is less of a factor for AA Guns. I have done my best to explain how this works:
 
