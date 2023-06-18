@@ -24,12 +24,12 @@ Submarines have a variety of useful abilities that can make naval operations a n
 Submarines are the only "stealth" unit in the game, which means the get the "First Strike" in every engagement, whether Attacking or Defending. If they destroy a Unit during this "First Strike", that unit cannot fire back. The only exception to this is when enemy Destroyers are present. If two fleets battle and each fleet has a submarine, both submarines get their "First Strike" before normal combat begins.
 
 ### -Stealthy Movement-
-Submarines can simply choose to not engage in combat (the "Submerge" option at the beginning of combat), and can Combat Move through and past Sea Zones that have enemy vessels present. This is very useful if you're trying to hit a target deep within enemy territory. Submarines are also not hindered by enemy-controlled canals, and can Non-Combat Move through or into Sea Zones that have enemy vessels present. However, enemies can also move through Sea Zones that are only occupied by a Submarine.
+Submarines can simply choose to not engage in combat (the "Submerge" option at the beginning of combat), and can Combat Move through and past Sea Zones that have enemy vessels present. This is very useful if you're trying to hit a target deep within enemy territory. Submarines are also not hindered by enemy-controlled canals and can Non-Combat Move through or into Sea Zones that have enemy vessels present (so long as none of them are Destroyers or opposing Submarines).
 
->Destroyers render a Submarine's stealth abilities useless
+>Destroyers render a Submarine's stealth abilities useless, but opposing Submarines simply block each other's movements like normal enemy units.
 
 ### -Block Amphibious Landing-
-The presence of a Submarine blocks amphibious landings by enemy Transports, Battleships, and Cruisers.
+The presence of a Submarine prevents amphibious landings by enemy Transports unless they are escorted.
 
 ### -Aircraft Immune-
 Submarines are the only units completely immune to Aircraft in the game. However, Aircraft are also immune to Submarines.
@@ -82,7 +82,7 @@ Attack: 4 | Defense: 4 | Movement: 2 {Hit Points: 2}
 
 Bombard: 4
 
-Blockade: 1
+Blockade: 2
 
 Transporting Capacity: 3
 
@@ -106,7 +106,7 @@ Carrier Capacity: 3
 
 Aircraft Carriers are the bridge between 20th and 21st century warfare. He who controls the skies, controls the world. With an Aircraft Carrier, your force projection range becomes limitless.
 
-While not particularly impressive on their own, Aircraft Carriers shine in their ability to act as mobile Landing Zones for your aircraft. They can also scramble Fighters to defend nearby territories from enemy units. _(Carriers will be able to deploy 1 Fighter during Unit Placement in an upcoming version.)_ Carriers can support up to 3 Air Units comprising of Fighters and/or Tactical Bombers, as denoted by the "Carrier Capacity" stat.
+While not particularly impressive on their own, Aircraft Carriers shine in their ability to act as mobile Landing Zones for your aircraft. They can also scramble Fighters to defend nearby territories from enemy units. Carriers can support up to 3 Air Units comprising of Fighters and/or Tactical Bombers, as denoted by the "Carrier Capacity" stat.
 
 Carriers can survive 1 hit before being destroyed. If the Carrier is _**Damaged OR Destroyed**_, the Air Units it was supporting will no longer have a safe place to land at the end of the turn and will be lost unless you were the one attacking, in which case you will have the opportunity to find an alternate landing zone for your aircraft during the Non-Combat Move phase before they are lost. Either way: Protect your Carriers!
 
@@ -118,7 +118,7 @@ Lastly, Carriers give purpose to the "Blockade" stats on Fighters and Tactical B
 
 Blockades, or Blockade Zones, are special Sea Zones (marked with the icon provided) which can hinder the PU generation of your enemies if you have warships, fighters, and/or tactical bombers present in those zones at the end of the enemy's turn.
 
-Each unit in a Blockade Zone gets to roll a 6-sided die based on it's Blockade Stat. For example: Submarines have a Blockade Stat of 2, meaning it rolls twice. Battleships have a Blockade Stat of 1, meaning it rolls once.
+Each unit in a Blockade Zone reduces the income of adjacent territories by its Blockade Stat. For example: Submarines have a Blockade Stat of 2, meaning each Submarine reduces the enemy's income by 2. Cruisers have a Blockade Stat of 1, meaning each cruiser reduces the enemy's income by 1.
 
-The combined total of these dice rolls is subtracted from the enemy's PU generation at the end of their turn. For each territory that the Blockade Zone is adjacent to, the maximum PU that can be subtracted from the enemy's generation is the total of each adjacent territory's PU generation. This means if a Blockade Zone is adjacent to 3 Territories, and each territory produces 2 PU, then a maximum of 6 PU can be subtracted from the enemy's PU generation that turn. However, this is only true if the enemy in question controls all three of those territories.
+The combined total of these reductions is subtracted from the enemy's PU generation at the end of their turn. For each territory that the Blockade Zone is adjacent to, the maximum PU that can be subtracted from the enemy's generation is the total of each adjacent territory's PU generation. This means if a Blockade Zone is adjacent to 3 Territories, and each territory produces 2 PU, then a maximum of 6 PU can be subtracted from the enemy's PU generation that turn. However, this is only true if the enemy in question controls all three of those territories.
 >To try to put it simply, Blockade Zones at best (or worst) can only reduce a territory's income to zero. Blockade Zones cannot cause a territory to become a "negative income" territory.
