@@ -26,7 +26,6 @@
 
 * Tactical Bomber Defense is now 2 instead of 3
 * Tactical Bomber Air Defense is now 1
-* Tactical Bombers now provide "Combined Arms" Support to Artillery, boosting Attack & Defense by 1
 
 ### Infrastructure
 * Minor Factories now have 15 HP and can deploy up to 7 Units
