@@ -6,9 +6,10 @@ RISK of Defeat is designed to be a hybridization of the classic strategic board-
 
 ---
 
-Before the game begins, you can select how many players will participate by clicking on the Checkboxes to the left of each team's name (under the "Use" column). There are a maximum of 8 teams or players, with a 9th "None" player hidden in local games and only visible/editable to the host of online games. _(This "None" player should always be set to "Do Nothing AI" when given the option. The purpose of this "None" player will be explained in the "Winning the Game" section.)_
+Before the game begins, you can select how many players will participate by clicking on the Checkboxes to the left of each team's name (under the "Use" column). By default, all player slots are activated. Uncheck the "use" checkbox if you do not wish to use that team. There is a maximum of 8 players.
 
-Once the players have been decided and the game is launched, you will be greeted with a blank and entirely uncontrolled map. Each player will take turns choosing a territory and placing a single unit on that territory. Every team is given 5 Infantry Units, 4 Armor Units, and a Minor Factory to place on these territories, for a total of 10 Territories per player when territory selection finishes.
+Once the players have been decided and the game is launched, you will be greeted with a blank and entirely uncontrolled map. Each player will take turns choosing a territory and placing a single unit on that territory. Every team is given 10 Infantry Units to place on these territories, for a total of 10 Territories per player when territory selection finishes.
+> NOTE: There are 228 Territories on the map (excluding sea zones). Therefore, even with a full game of 8 players, more than half of the map will be unclaimed when territory selection finishes.
 
 Players take turns in a pre-determined order for ALL phases, including the territory selection mentioned above:
 1. Germans [GREY]
