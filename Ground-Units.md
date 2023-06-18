@@ -58,13 +58,13 @@ Artillery also get a +1 bonus to Attack and Defense when friendly Tactical Bombe
 
 ## AA Gun ![aaGun](https://user-images.githubusercontent.com/19656239/162413140-230cb86b-b340-4723-860c-cc7f18740824.png)
 
-Attack: 0 | Defense: 0 | Movement: 1
+Attack: 0 | Defense: 3 | Movement: 1
 
 Transport Cost: 5
 
 ---
 
-Looking at the AA Gun's statistics, you may think AA Guns are useless. However, they have a special property that allows them to attack Aircraft before they have a chance to fight back.
+AA Guns are exclusively a defensive unit.
 
 Similar to Submarines, AA Guns get the "First Strike" on enemy aircraft. This means any aircraft shot down by your AA guns do not get to shoot back. However, AA Gun damage is calculated/rolled differently from other units. AA have "Low Luck" mechanics, meaning that luck is less of a factor for AA Guns. I have done my best to explain how this works:
 
@@ -77,5 +77,3 @@ For example:
  
 
 AA Guns are meant to be an initial screen against Aircraft and to discourage Bombing Raids on your Infrastructure. AA Guns will also fire at passing Enemy Aircraft, not just aircraft attacking their territory! Build that AA network!
-
-AA Guns are useless against Ground and Sea Units, and cannot move during the Combat Move phase. They MUST be protected by other Ground Units or they will be lost!
