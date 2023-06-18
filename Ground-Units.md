@@ -28,7 +28,7 @@ Transport Cost: 5
 
 ---
 
-Mechanized Infantry are also very similar to regular Infantry. Mechanized Infantry are faster than Infantry or Marines, and can "Blitz" if it is moved along with an Armour Unit.
+Mechanized Infantry are also very similar to regular Infantry. Mechanized Infantry are faster than Infantry or Marines, and can "Blitz" if it is moved along with an Armour Unit. Mechanized Infantry also gain +1 Attack & Defense when paired with Armour!
 
 >Units that can Blitz are able to capture Undefended Enemy Territory (not Unclaimed Territory) and then immediately move to another territory in the Combat Move phase.
 
@@ -40,7 +40,7 @@ Transport Cost: 6
 
 ---
 
-Armor Units are the strongest Ground Units in the game, but also the most expensive Ground Units. They can Blitz with or without Mechanized Infantry, and provide "Combined Arms" support to Tactical Bombers, giving them +1 Attack.
+Armor Units are the strongest Ground Units in the game, but also the most expensive Ground Units. They can Blitz with or without Mechanized Infantry, and provide "Combined Arms" support to Mechanized Infantry, giving them +1 Attack & Defense.
 
 >Units that can Blitz are able to capture Undefended Enemy Territory (not Unclaimed Territory) and then immediately move to another territory in the Combat Move phase.
 
@@ -52,20 +52,30 @@ Transport Cost: 5
 
 ---
 
-Artillery is good to pair with regular Infantry or Mechanized Infantry as both of those units gain a +1 Bonus to Attack when Artillery is with them. Marines do not get this bonus. 
+Artillery is good to pair with regular Infantry or Mechanized Infantry as both of those units gain a +1 Bonus to Attack & Defense when Artillery is with them. Marines do not get this bonus.
+
+Artillery also get a +1 bonus to Attack and Defense when friendly Tactical Bombers are present.
 
 ## AA Gun ![aaGun](https://user-images.githubusercontent.com/19656239/162413140-230cb86b-b340-4723-860c-cc7f18740824.png)
 
 Attack: 0 | Defense: 0 | Movement: 1
 
-Transport Cost: 6
+Transport Cost: 5
 
 ---
 
 Looking at the AA Gun's statistics, you may think AA Guns are useless. However, they have a special property that allows them to attack Aircraft before they have a chance to fight back.
 
-AA Guns get to fire (roll) once per Aircraft that enters its territory, up to a maximum of 3 times per AA Gun. This means that 1 AA Gun can potentially shoot down up to 3 Aircraft, though that is unlikely. An AA Gun successfully shoots down an Aircraft on a roll of 1.
+AA Guns get to fire (roll) before any aircraft deal damage to anything. However, AA Guns damage is calculated/rolled differently from other units. AA have "Low Luck" mechanics, meaning that luck is less of a factor for AA Guns. I have done my best to explain how this works:
 
-You DO NOT get more rolls for more AA Guns. More AA Guns simply allow you to shoot at larger numbers of Aircraft. If there are only 3 Aircraft, the AA Guns only get 3 rolls even if there are 30 AA Guns. AA Guns are meant to be an initial screen against Aircraft and to discourage Bombing Raids on your Infrastructure.
+Each AA Gun can "fire" once at an enemy aircraft and the maximum number of times all of your AA Guns in a specific territory can "fire" is equal to the number of Enemy Aircraft OR the number of AA Guns you have on that territory, whichever is LOWER. For every 6 times your AA Guns "fire", you are given an automatic hit, and any remainder shots are rolled against to see if you get an extra hit.
+
+For example: 
+* If your AA Guns fire 8 times, you get one hit, then roll one die. If that die is 2 or lower, you get another hit. 
+* If your AA Guns fire exactly 6 times, you only get 1 hit and no roll.
+* If your AA Guns fire less than 6 times, you roll against the number of shots taken (ie: 5 shots means any roll of 5 or lower hits) to hit.
+ 
+
+AA Guns are meant to be an initial screen against Aircraft and to discourage Bombing Raids on your Infrastructure. AA Guns will also fire at passing Enemy Aircraft, not just aircraft attacking their territory! Build that AA network!
 
 AA Guns are useless against Ground and Sea Units, and cannot move during the Combat Move phase. They MUST be protected by other Ground Units or they will be lost!
