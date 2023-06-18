@@ -1,6 +1,6 @@
 Politics can be a powerful tool in RISK of Defeat. The popular adage "the pen is mightier than the sword" applies even in global conflict.
 
-After purchasing the units you plan to place at the end of your turn, you will be greeted with a Politics prompt. By default, all nations will be Neutral with each other (ignore the "None" player). You will have the option to offer an Alliance with, or go to war with, any Players during this time. However, these options require Influence to perform. You will not have any Influence to use until the 2nd Round.
+After purchasing the units you plan to place at the end of your turn, you will be greeted with a Politics prompt. By default, all nations will be Neutral with each other. You will have the option to offer an Alliance with, or go to war with, any Players during this time. However, these options require Influence to perform. You will not have any Influence to use until the 2nd Round.
 
 ## Influence ![Influence_large](https://user-images.githubusercontent.com/19656239/162631029-e53da611-9c81-46a2-8cb6-e801b494d59a.png)
 
