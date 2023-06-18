@@ -1,3 +1,52 @@
+# 0.1.3
+
+## Bug Fixes
+
+### Submarines
+* During Non-Combat Moves, Submarines can still move through enemies but non-submarine enemies can no longer move through Submarines.
+
+## Balance Changes
+
+### Fighters
+* Attack reduced to 1
+* Defense reduced to 1
+* Blockade value reduced to 0
+
+### Tactical Bombers
+* Attack reduced to 2
+* Air Attack reduced to 0
+* Blockade value reduced to 1
+
+### Bombers
+* Defense reduced to 0
+
+### Battleships
+* Blockade value increased to 2
+
+### Blockades
+* The Blockade value of a ship now represents a flat PU reduction rather than the number of dice rolled.
+
+### AA Guns
+* AA Guns now fire once each, regardless of the number of enemy aircraft present
+* AA Guns now have 3 Defense but cannot target Armor or Sea Units
+* AA Guns can no longer be captured
+
+## Other Changes
+Removed "u" from Armor and Harbor
+
+## Notes
+On paper, aircraft were too powerful for Land Battles on their own, particularly Fighters, which were just as strong as Tanks statistically. This left Tactical Bombers in an odd spot where they needed to be with Fighters in order to provide tangible benefits to their existence, but why build a Tactical Bomber when you can just build another Fighter? Fighters now lean heaviest into Air Battles and hold a proper Escort/Search and Destroy role, Tactical Bombers hold a strong Utility role, and Bombers are powerful Disruptors.
+
+Bombers are now (effectively) purely offensive units, which provides a proper counterpart to the AA Gun.
+
+It was far too easy to blockade territories with a single naval or air unit. Now more force is needed to completely stifle a region's production.
+
+Large vessels ignoring Submarines during non-combat moves didn't make sense to me. Submarines can still sneak past each other though.
+
+Capturing AA Guns needed to go. I foresaw the creation of Aircraft exclusion zones that would be completely impenetrable otherwise. However, to compensate, they can now shoot at land units.
+
+***
+
 # 0.1.2
 
 ## Bug Fixes
@@ -41,7 +90,7 @@
 ### Combined Arms/Support Bonuses
 * Artillery provides attack AND defense bonuses to Infantry and Mechanized Infantry
 * Tactical Bombers now provide Combined Arms support to Artillery (+1 Attack & Defense)
-* Tactical Bombers no longer receive +1 Attack from Armour
+* Tactical Bombers no longer receive +1 Attack from Armor
 
 ### Misc. Balance Changes
 * Sea Zones 78, 93, 113, 116, and 123 are now Blockade Zones
@@ -77,11 +126,11 @@ _First "Official" BETA Version_
 
 ## Balance Changes
 * Changed starting units to 10 Infantry.
-* Limited the number of Factories, Harbours, and Airfields each player can build per game
+* Limited the number of Factories, Harbors, and Airfields each player can build per game
 * Minor Factory: 10
 * Major Factory: 5
 >_Factory Upgrades are not limited_
-* Harbour: 5
+* Harbor: 5
 * Airfield: 5
 * Infantry Transport Cost reduced from 5 to 3
 * Marine Transport Cost reduced from 4 to 3
