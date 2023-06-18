@@ -40,7 +40,7 @@ Transport Cost: 6
 
 ---
 
-Armor Units are the strongest Ground Units in the game, but also the most expensive Ground Units. They can Blitz with or without Mechanized Infantry, and provide "Combined Arms" support to Mechanized Infantry, giving them +1 Attack & Defense.
+Armor Units are the strongest Ground Units in the game, but also the most expensive Ground Units. They can Blitz with or without Mechanized Infantry, and provide "Combined Arms" support to Mechanized Infantry, giving them +1 Attack & Defense. They are also the only ground unit immune to AA Guns.
 
 >Units that can Blitz are able to capture Undefended Enemy Territory (not Unclaimed Territory) and then immediately move to another territory in the Combat Move phase.
 
