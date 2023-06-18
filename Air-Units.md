@@ -32,7 +32,7 @@ Carrier Cost: 1
 
 Tactical Bombers are the little brothers of the Bombers. These Air Units are capable of performing Bombing Raids on enemy Airfields and Harbors, and deal 1 or 2 damage to them. 
 
-The ability for Tactical Bombers to operate from Aircraft Carriers makes them valuable for naval operations, and the "Combined Arms" support they receive from Fighter Units can make Tactical Bombers devastating against enemy ground forces. Likewise, Tactical Bombers provide Combined Arms support to Artillery, giving them +1 Attack & Defense. These factors, along with the Tactical Bomber's other capabilities, make it very versatile on the battlefield.
+The ability for Tactical Bombers to operate from Aircraft Carriers makes them valuable for naval operations, and the "Combined Arms" support they receive from Fighter Units can make Tactical Bombers devastating against enemy ground forces. Likewise, Tactical Bombers provide Combined Arms support to Artillery, giving them +1 Attack & Defense. Like Fighters, Tactical Bombers can be Scrambled to defend territory from threats. These factors, along with the Tactical Bomber's other capabilities, make it very versatile.
 
 >Tactical Bombers require a safe place to land at the end of every turn. Allied and Neutral Territory is acceptable, but Aircraft Carriers can also provide a safe place to land.
 
