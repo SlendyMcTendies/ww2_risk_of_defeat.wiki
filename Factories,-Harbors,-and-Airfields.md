@@ -57,6 +57,8 @@ Minor Factories can take up to 15 damage.
 Harbors, Airfields, and Factory Upgrades can take up to 20 damage. 
 Major Factories can take up to 30 damage.
 
+When a building is captured, it takes 5 damage.
+
 For each point of damage a building take, you are able to deploy 1 less unit from building until it is repaired (this still follows the rules concerning combined infrastructure). Repairs cost 2PU per point of damage.
 
 _**You can place 2 buildings of the same type on a single territory, for a maximum of 6 buildings (2 Factories, 2 Airfields, and 2 Harbors).**_ This will not increase the number of units you can deploy, this simply hardens the territory against Bombing Raids by giving you "backup" infrastructure.
