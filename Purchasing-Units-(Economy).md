@@ -4,16 +4,16 @@ Each territory has a number next to its name. This number designates how many Pr
 
 If you control an entire Continent, you will be awarded Bonus Production Units per turn (similar to RISK). The PU Number on each territory is colored to reflect what Continent it is part of. The Colors and Bonus PU for each continent are as follows:
 
-    Continent       | Color  | Bonus
-    Pacific Islands | GREY   |  +3
-    South America   | RED    |  +3
-    Australia       | PURPLE |  +4
-    North America   | YELLOW |  +6
-    Africa          | BROWN  |  +6
-    Europe          | BLUE   | +14
-    Asia            | GREEN  | +20
+    Continent       | Color  | Bonus | Territories
+    Pacific Islands | GREY   |  +3   |     15 
+    South America   | RED    |  +3   |     13
+    Australia       | PURPLE |  +4   |     15
+    North America   | YELLOW |  +6   |     17
+    Africa          | BROWN  |  +6   |     30
+    Europe          | BLUE   | +14   |     43
+    Asia            | GREEN  | +20   |     94
 
-There are 224 conquerable territories and they generate a total of 344 Production Units. With the Continent Bonuses, this total increases to 400 (56 total Bonus PU). You can check if you've conquered an entire continent by checking the "Objectives" tab on the right side of the game screen and finding your team name in the list. If there's a green "T" next to an objective, you have completed that objective. Objectives can be un-completed and re-completed. The game performs a hard-check for complete objectives at the end of your turn.
+There are 229 conquerable territories and they generate a total of 346 Production Units. With the Continent Bonuses, this total increases to 402 (56 total Bonus PU). 1 territory in Europe and in Asia do not produce PU (Pripet Marshes and Himalayas) these do not need to be controlled for either Continent Bonus. You can check if you've conquered an entire continent by checking the "Objectives" tab on the right side of the game screen and finding your team name in the list. If there's a green "T" next to an objective, you have completed that objective. Objectives can be un-completed and re-completed. The game performs a hard-check for complete objectives at the end of your turn.
 
 You are NOT required to spend all of your PU every turn! If you're lacking PU, you can save it for the next turn! You get a summary of your PU generation at the end of your turn. 
 
