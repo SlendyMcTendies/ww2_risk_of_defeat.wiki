@@ -1,3 +1,21 @@
+# 0.1.5 (Unreleased)
+
+## Bug Fixes
+
+### Infrastructure
+* Buildings can no longer be placed on Pripet Marshes or Himalayas
+* Harbors can no longer be placed on Land Locked territories
+
+## Balance Changes
+
+### Battleship
+* Movement is now 1 (was 2)
+* No longer able to transport units
+> Equivalent speed and transporting capacity, along with having 2 HP made Battleships a "strictly better" unit than Cruisers for a relatively marginal increase in cost. Now these powerful units are slow to compensate for their power and can no longer transport units for an amphibious assault, firmly returning Cruisers to their multipurpose role.
+
+## Other Changes
+(none)
+
 # 0.1.4
 
 ## Bug Fixes
