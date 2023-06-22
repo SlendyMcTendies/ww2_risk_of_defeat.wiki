@@ -24,7 +24,7 @@ Submarines have a variety of useful abilities that can make naval operations a n
 Submarines are the only "stealth" unit in the game, which means the get the "First Strike" in every engagement, whether Attacking or Defending. If they destroy a Unit during this "First Strike", that unit cannot fire back. The only exception to this is when enemy Destroyers are present. If two fleets battle and each fleet has a submarine, both submarines get their "First Strike" before normal combat begins.
 
 ### -Stealthy Movement-
-Submarines can simply choose to not engage in combat (the "Submerge" option at the beginning of combat), and can Combat Move through and past Sea Zones that have enemy vessels present. This is very useful if you're trying to hit a target deep within enemy territory. Submarines are also not hindered by enemy-controlled canals and can Non-Combat Move through or into Sea Zones that have enemy vessels present (so long as none of them are Destroyers or opposing Submarines).
+Submarines can simply choose to not engage in combat (the "Submerge" option at the beginning of combat), and can Combat Move through and past Sea Zones that have enemy vessels present. This is very useful if you're trying to hit a target deep within enemy territory. Submarines are also not hindered by enemy-controlled canals and can Non-Combat Move through or into Sea Zones that have enemy vessels present (so long as none of them are Destroyers).
 
 >Destroyers render a Submarine's stealth abilities useless, but opposing Submarines simply block each other's movements like normal enemy units.
 
