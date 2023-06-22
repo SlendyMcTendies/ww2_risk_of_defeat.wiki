@@ -1,4 +1,4 @@
-# 0.1.5 (Unreleased)
+# 0.2.0 (Unreleased)
 
 ## Bug Fixes
 
@@ -12,6 +12,14 @@
 * Movement is now 1 (was 2)
 * No longer able to transport units
 > Equivalent speed and transporting capacity, along with having 2 HP made Battleships a "strictly better" unit than Cruisers for a relatively marginal increase in cost. Now these powerful units are slow to compensate for their power and can no longer transport units for an amphibious assault, firmly returning Cruisers to their multipurpose role.
+
+### Sahara Desert
+* The Sahara Desert is now only passable by Aircraft
+
+### Victory Conditions
+* Every territory is now a "Victory City"
+* Solo Victory requires 67% of land conquered (153 territories)
+* Allied Victory requires Global Domination by that alliance
 
 ## Other Changes
 (none)
