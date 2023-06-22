@@ -1,3 +1,38 @@
+# 0.1.4
+
+## Bug Fixes
+
+### Infrastructure
+* Buildings no longer participate in combat and therefore can no longer be "killed"
+
+## Balance Changes
+
+### Infantry
+* Cost 2 PU (was 3)
+
+### Mechanized Infantry
+* Cost 3 PU (was 5)
+
+### Marine
+* Cost 3 PU (was 5)
+
+### Submarine
+* Cost 8 PU (was 6)
+
+### AA Gun
+* Can now be deployed at any building
+
+### Infrastructure
+* Buildings take 5 damage when captured
+
+### Map & Territories
+* The Sahara Desert is now passable
+* Pripet Marshes and Himalayas are now passable for Air Units, Infantry, and Marines
+
+## Other Changes
+
+* The map now has a cleaner look on land territories; "Pro-Axis" and "Pro-Allies" along with other details have been removed due to causing confusion to new players
+
 # 0.1.3
 
 ## Bug Fixes
