@@ -13,7 +13,7 @@ If you control an entire Continent, you will be awarded Bonus Production Units p
     Europe          | BLUE   | +14   |     43
     Asia            | GREEN  | +20   |     94
 
-There are 229 conquerable territories and they generate a total of 346 Production Units. With the Continent Bonuses, this total increases to 402 (56 total Bonus PU). 1 territory in Europe and in Asia do not produce PU (Pripet Marshes and Himalayas) these do not need to be controlled for either Continent Bonus. You can check if you've conquered an entire continent by checking the "Objectives" tab on the right side of the game screen and finding your team name in the list. If there's a green "T" next to an objective, you have completed that objective. Objectives can be un-completed and re-completed. The game performs a hard-check for complete objectives at the end of your turn.
+There are 229 territories and they generate a total of 346 Production Units. With the Continent Bonuses, this total increases to 402 (56 total Bonus PU). The Pripet Marshes and Himalayas do not produce PU and do not need to be controlled for any Continent Bonus. You can check if you've conquered an entire continent by checking the "Objectives" tab on the right side of the game screen and finding your team name in the list. If there's a green "T" next to an objective, you have completed that objective. Objectives can be un-completed and re-completed. The game performs a hard-check for complete objectives at the end of your turn.
 
 You are NOT required to spend all of your PU every turn! If you're lacking PU, you can save it for the next turn! You get a summary of your PU generation at the end of your turn. 
 
