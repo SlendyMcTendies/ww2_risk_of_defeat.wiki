@@ -17,9 +17,10 @@
 * The Sahara Desert is now only passable by Aircraft
 
 ### Victory Conditions
-* Every territory is now a "Victory City"
-* Solo Victory requires 67% of land conquered (153 territories)
-* Allied Victory requires Global Domination by that alliance
+* Every territory is now a "Victory City" (VC could now be thought of as "Victory _Condition_" points)
+* Solo Victory requires 67% of land conquered (152 out of 227 territories)
+* Allied Victory requires complete Global Domination by that alliance (227 territories)
+> Pripet Marshes and Himalayas are not counted for Victory
 
 ## Other Changes
 (none)
