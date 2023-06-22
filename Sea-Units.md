@@ -26,7 +26,7 @@ Submarines are the only "stealth" unit in the game, which means the get the "Fir
 ### -Stealthy Movement-
 Submarines can simply choose to not engage in combat (the "Submerge" option at the beginning of combat), and can Combat Move through and past Sea Zones that have enemy vessels present. This is very useful if you're trying to hit a target deep within enemy territory. Submarines are also not hindered by enemy-controlled canals and can Non-Combat Move through or into Sea Zones that have enemy vessels present (so long as none of them are Destroyers).
 
->Destroyers render a Submarine's stealth abilities useless, but opposing Submarines simply block each other's movements like normal enemy units.
+>Destroyers render a Submarine's stealth abilities useless.
 
 ### -Block Amphibious Landing-
 The presence of a Submarine prevents amphibious landings by enemy Transports unless they are escorted.
