@@ -23,7 +23,7 @@
 > Pripet Marshes and Himalayas are not counted for Victory
 
 ## Other Changes
-(none)
+* Removed VC icons from the map
 
 # 0.1.4
 
