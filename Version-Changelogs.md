@@ -1,3 +1,13 @@
+# 0.2.1
+
+## Bug Fixes
+
+### Politics
+* British properly drain Influence at end of Unit Placement phase
+
+## Other Changes
+* British player is now a more distinguishable shade of Orange
+
 # 0.2.0
 
 ## Bug Fixes
