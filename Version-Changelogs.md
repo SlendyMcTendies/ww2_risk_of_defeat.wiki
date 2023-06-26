@@ -12,7 +12,7 @@
 * Carriers require Airfields to be placed as well
 
 ### Factories
-Major Factories are now an upgrade of Medium Factories
+* Major Factories are now an upgrade of Medium Factories
 
 ## New Features
 * Surrender System
