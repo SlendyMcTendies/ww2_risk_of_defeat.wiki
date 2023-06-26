@@ -1,3 +1,22 @@
+# 0.3.0 (Work In Progress)
+
+## Bug Fixes
+
+### Unit Placement
+* Harbors will be destroyed and refunded if placed on bad territories, aka places where they would be useless
+
+## Balance Changes
+
+### Strategic Bombers, Battleships, and Aircraft Carriers
+* Minor Factories no longer satisfy placement requirements
+* Carriers require Airfields to be placed as well
+
+### Factories
+Major Factories are now an upgrade of Medium Factories
+
+## New Features
+* Surrender System
+
 # 0.2.1
 
 ## Bug Fixes
