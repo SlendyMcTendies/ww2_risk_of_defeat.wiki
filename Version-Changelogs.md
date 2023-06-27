@@ -13,9 +13,15 @@
 
 ### Factories
 * Major Factories are now an upgrade of Medium Factories
+* Major Factories now cost 20 PU instead of 60
+* Only 1 Factory per type may be place per territory
+> You can have 1 Minor Factory, 1 Medium Factory, and 1 Major Factor on a territory at most (might be changed)
+
+## Harbors & Airfields
+* Only 1 Harbor and Airfield may exist in a single territory (may have one of each, but not two of each anymore)
 
 ## New Features
-* Surrender System
+* Surrender System (WIP)
 
 # 0.2.1
 
