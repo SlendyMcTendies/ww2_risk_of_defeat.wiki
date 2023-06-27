@@ -17,7 +17,7 @@
 * Only 1 Factory per type may be place per territory
 > You can have 1 Minor Factory, 1 Medium Factory, and 1 Major Factor on a territory at most (might be changed)
 
-## Harbors & Airfields
+### Harbors & Airfields
 * Only 1 Harbor and Airfield may exist in a single territory (may have one of each, but not two of each anymore)
 
 ## New Features
