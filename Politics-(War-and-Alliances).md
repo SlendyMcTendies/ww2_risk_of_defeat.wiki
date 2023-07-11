@@ -16,7 +16,7 @@ Declaring War costs 1 Influence, Offering a Ceasefire costs 2 Influence, and Off
 
 ---
 
-### -Surrender-
+### Surrender
 
 Three surrender options are available:
 
