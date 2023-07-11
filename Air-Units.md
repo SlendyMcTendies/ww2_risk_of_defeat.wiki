@@ -12,7 +12,7 @@ Carrier Cost: 1
 
 Fighters are the quintessential air unit for any military and are vital for both offense and defense, and are designed to fight off enemy aircraft (hence the name). Fighters can be Scrambled from nearby Airfields or Carriers to defend territory from any threats.
 
-Fighters also provide "Combined Arms" support to Tactical Bombers, giving them +1 Attack.
+Fighters also provide support to Tactical Bombers, giving them +1 Attack. They also receive support from Tactical Bombers, gaining +1 Defense.
 
 >Fighters require a safe place to land at the end of every turn. Allied and Neutral Territory is acceptable, but Aircraft Carriers can also provide a safe place to land.
 
@@ -32,11 +32,11 @@ Carrier Cost: 1
 
 Tactical Bombers are the little brothers of the Bombers. These Air Units are capable of performing Bombing Raids on enemy Airfields and Harbors, and deal 1 or 2 damage to them. 
 
-The ability for Tactical Bombers to operate from Aircraft Carriers makes them valuable for naval operations, and the "Combined Arms" support they receive from Fighter Units can make Tactical Bombers devastating against enemy ground forces. Likewise, Tactical Bombers provide Combined Arms support to Artillery, giving them +1 Attack & Defense. Like Fighters, Tactical Bombers can be Scrambled to defend territory from threats. These factors, along with the Tactical Bomber's other capabilities, make it very versatile.
+The ability for Tactical Bombers to operate from Aircraft Carriers makes them valuable for naval operations, and the "Combined Arms" support they receive from Fighter Units can make Tactical Bombers devastating against enemy ground forces. Likewise, Tactical Bombers provide Combined Arms support to Fighters, giving them +1 Defense. Lastly, Tactical Bombers can also scramble, making them one of the most flexible units available.
 
 >Tactical Bombers require a safe place to land at the end of every turn. Allied and Neutral Territory is acceptable, but Aircraft Carriers can also provide a safe place to land.
 
-## Bombers ![bomber](https://user-images.githubusercontent.com/19656239/162420338-3261237d-f7f2-43c5-afac-a56b9eea5d1a.png)
+## Strategic Bombers ![bomber](https://user-images.githubusercontent.com/19656239/162420338-3261237d-f7f2-43c5-afac-a56b9eea5d1a.png)
 
 Attack: 3 | Defense: 0 | Movement: 5
 
@@ -48,7 +48,7 @@ Transporting Capacity: 6
 
 ---
 
-Bombers (Strategic Bombers) are best at crippling an enemy's economy and infrastructure. With the highest movement stat in the game, Bombers project force in a way no other unit can. On top of this, Bombers can target any enemy building and cause considerable amounts of damage to them. However, they are highly lacking in defensive capabilities and are unable to land on Carriers, making them a rather specialized Disruptor unit. Bombers require both an Airfield and Factory in the same territory to be deployed during Unit Placement.
+Strategic Bombers are best at crippling an enemy's economy and infrastructure. With the highest movement stat in the game, Bombers project force in a way no other unit can. On top of this, Bombers can target any enemy building and cause considerable amounts of damage to them. However, they are highly lacking in defensive capabilities and are unable to land on Carriers, making them a rather specialized Disruptor unit. Bombers require both an Airfield and Factory in the same territory to be deployed during Unit Placement.
 
 You can load 2 Infantry Units into Bombers to use as Paratroopers.
 
