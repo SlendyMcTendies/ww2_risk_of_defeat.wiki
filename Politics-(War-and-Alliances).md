@@ -12,13 +12,14 @@ There are a total of three Political Stances and four Political Actions availabl
 * While your Political Stance is "War" - you can _**Offer Ceasefire**_ to the other player, which will return your Political Stance to "Neutrality" if the other player accepts.
 * While your Political Stance is "Allied" - you can _**Break Alliance**_ which will immediately return your Political Stance to "Neutrality" with that player.
 
-Declaring War costs 1 Influence, Offering a Ceasefire costs 2 Influence, and Offering an Alliance or Breaking an Alliance costs 3 Influence. Therefore, you must consider and select your political actions carefully. It will take at least 1 Round to undo a mistake, if you manage to undo it at all.
+Declaring War costs 1 Influence, Offering a Ceasefire costs 2 Influence, and Offering an Alliance or Breaking an Alliance costs 3 Influence. Therefore, you must consider and select your political actions carefully. It will take at least 1 Round to undo most mistakes, if you manage to undo it at all.
 
 ---
 
-### -Surrendering- (Coming Soon)
+### -Surrender-
 
-Three surrender options will be available starting in 0.3.0:
+Three surrender options are available:
+
 * Military Surrender - Surrender to a player you are at war with. This will transfer all of your units and territories to the player you surrender to.
 
 * Transfer Ownership - Transfer ownership of your units and territories to an Ally. 
@@ -27,7 +28,8 @@ Three surrender options will be available starting in 0.3.0:
 * Total Surrender - Removes all units you control from the board and all territories you control will become "unclaimed" territory. 
 > This option is unavailable if you are at war with, or allied with, ANY player.
 
-Surrendering will not cost Influence and will have a confirmation dialogue to prevent accidental surrenders. The restrictions on when certain surrender types are available is intended to prevent abusing the surrender system to spoil an opponent's victory over a player, such as performing a Total Surrender or Transfer Ownership in order to rob a player of resources they would have otherwise acquired.
+All Surrender options will cost 3 Influence and will have a confirmation dialogue to prevent accidental surrenders. The restrictions on when certain surrender types are available is intended to prevent abusing the surrender system to spoil an opponent's victory over a player, such as performing a Total Surrender or Transfer Ownership in order to rob a player of resources they would have otherwise acquired.
+>Due to limitations with TripleA, accidental Surrender clicks will still result in Influence being spent.
 
 In the case of a player being at war with multiple opponents, then it simply boils down to who the surrendering player wishes to surrender to. While this may seem to defeat the purpose of restricting the other surrender types, this will either make the game more interesting and competitive or bring the game to its inevitable conclusion more swiftly so that another game can be started.
 
