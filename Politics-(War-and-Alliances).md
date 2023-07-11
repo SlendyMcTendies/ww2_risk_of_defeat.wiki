@@ -14,9 +14,7 @@ There are a total of three Political Stances and four Political Actions availabl
 
 Declaring War costs 1 Influence, Offering a Ceasefire costs 2 Influence, and Offering an Alliance or Breaking an Alliance costs 3 Influence. Therefore, you must consider and select your political actions carefully. It will take at least 1 Round to undo most mistakes, if you manage to undo it at all.
 
----
-
-### Surrender
+## Surrender
 
 Three surrender options are available:
 
