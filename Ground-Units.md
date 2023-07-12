@@ -6,7 +6,7 @@ Transport Cost: 3
 
 ---
 
-Infantry are your basic ground unit. They're slow and better at defending than attacking. However, their cheap cost makes them excellent fodder to preserve your more expensive (and more powerful) units. They become more formidable when paired with Artillery.
+Infantry are your basic ground unit. They're slow and better at defending than attacking. However, their cheap cost makes them excellent fodder to preserve your more expensive (and more powerful) units. They become more formidable when paired with Artillery and Armor. Artillery provides a +1 Attack bonus to Infantry, while Armor provides a +1 bonus to Attack and Defense.
 
 Infantry can also be loaded into Bombers as Paratroopers! Send them behind enemy lines or quickly send reinforcements where they're needed most!
 
@@ -18,7 +18,7 @@ Transport Cost: 3
 
 ---
 
-Marines are very similar to Infantry. However, they get a +1 bonus to Attack when they perform an Amphibious Attack (being unloaded onto enemy territory) and are the only units that can be transported on Battleships and Cruisers, making them slightly more expensive than regular Infantry. Marines cannot be used as Paratroopers.
+Marines are very similar to Infantry. However, they get a +1 bonus to Attack when they perform an Amphibious Attack (being unloaded onto enemy territory during the Combat Move phase), making them slightly more expensive than regular Infantry. Marines cannot be used as Paratroopers.
 
 ## Mechanized Infantry ![mech_infantry](https://user-images.githubusercontent.com/19656239/162408553-f30905d5-49ce-4157-8f95-1dba50692e38.png)
 
@@ -40,21 +40,19 @@ Transport Cost: 6
 
 ---
 
-Armor Units are the strongest Ground Units in the game, but also the most expensive Ground Units. They can Blitz with or without Mechanized Infantry, and provide "Combined Arms" support to Mechanized Infantry, giving them +1 Attack & Defense. They are also the only ground unit immune to AA Guns.
+Armor Units are the strongest Ground Units in the game, but also the most expensive Ground Units. They can Blitz with or without Mechanized Infantry, and provide support to Mechanized Infantry and Infantry, giving them +1 Attack & Defense. They are also the only ground unit immune to AA Guns.
 
 >Units that can Blitz are able to capture Undefended Enemy Territory (not Unclaimed Territory) and then immediately move to another territory in the Combat Move phase.
 
 ## Artillery ![artillery](https://user-images.githubusercontent.com/19656239/162412951-f3435003-affb-4837-890a-255537054d24.png)
 
-Attack: 2 | Defense: 2 | Movement: 1
+Attack: 1 | Defense: 1 | Movement: 1
 
 Transport Cost: 5
 
 ---
 
-Artillery is good to pair with regular Infantry or Mechanized Infantry as both of those units gain a +1 Bonus to Attack & Defense when Artillery is with them. Marines do not get this bonus.
-
-Artillery also get a +1 bonus to Attack and Defense when friendly Tactical Bombers are present.
+Artillery is used almost exclusively as a support unit, and is best to pair with regular Infantry or Mechanized Infantry as both of those units gain a +1 Bonus to Attack when Artillery is with them. Artillery receives a +1 to Attack and Defense if Infantry, Mechanized Infantry, or Marines are in the same territory (does not stack). Though Marines can provide a bonus to Artillery, Marines do not receive any bonuses from Artillery.
 
 ## AA Gun ![aaGun](https://user-images.githubusercontent.com/19656239/162413140-230cb86b-b340-4723-860c-cc7f18740824.png)
 
@@ -75,5 +73,6 @@ For example:
 * If you have 6 AA Guns, you always get one hit. (6 / 6 = 1)
 * If you have less than 6 AA Guns, you roll against the number of AA Guns present to hit (ie: 5 guns means any roll of 5 or lower hits). (5 / 6 = 0 R5)
  
-
 AA Guns are meant to be an initial screen against Aircraft and to discourage Bombing Raids on your Infrastructure. AA Guns will also fire at passing Enemy Aircraft, not just aircraft attacking their territory! Build that AA network!
+
+However, note that AA Guns require non-AA Gun ground units in their territory to repel ground attacks, otherwise they will be captured without a fight! Be careful about having undefended AA Guns!
