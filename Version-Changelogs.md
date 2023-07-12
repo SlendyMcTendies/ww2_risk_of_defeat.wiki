@@ -1,11 +1,17 @@
-# 0.3.0 (Work In Progress)
+# 0.3.0
 
 ## Bug Fixes
 
 ### Unit Placement
-* Harbors will be destroyed and refunded if placed on bad territories, aka places where they would be useless
+* Harbors ACTUALLY can't be placed on Landlocked territories anymore
+* No buildings can be placed on Pripet Marshes or Himalayas anymore
+* No buildings can be placed on AirPath 
+> AirPath is a "dummy" territory not intended to be used in any way and only exists to allow planes to cross the Sahara Desert
 
 ## Balance Changes
+
+### Economy Rebalance
+* The majority of units have had their costs adjusted to reflect relative strength/usefulness
 
 ### Strategic Bombers, Battleships, and Aircraft Carriers
 * Minor Factories no longer satisfy placement requirements
@@ -13,15 +19,40 @@
 
 ### Factories
 * Major Factories are now an upgrade of Medium Factories
-* Major Factories now cost 20 PU instead of 60
+* Minor and Medium Factories now cost 30 PU instead of 20
+* Major Factories now cost 30 PU instead of 60
 * Only 1 Factory per type may be place per territory
-> You can have 1 Minor Factory, 1 Medium Factory, and 1 Major Factor on a territory at most (might be changed)
+> You might be able to have 1 Minor Factory, 1 Medium Factory, and 1 Major Factor on a territory. Further Testing Needed.
 
 ### Harbors & Airfields
 * Only 1 Harbor and Airfield may exist in a single territory (may have one of each, but not two of each anymore)
 
+### Unit Support
+* Artillery no longer provides a defense bonus
+* Tactical Bombers no longer support Artillery, and now support Fighters with a +1 Defense bonus
+* Armor now also provides a +1 Attack and Defense bonus to Infantry
+
 ## New Features
-* Surrender System (WIP)
+
+### Surrender Political Options
+* Military Surrender (if at war)
+* Transfer Ownership (if allied and NOT at war)
+* Total Surrender (if not allied or at war)
+* All surrender options cost 3 Influence to minimize potential abuse of the system
+
+### Bunker Unit
+* Costs 50 PU
+* Is a building
+* Provides +1 Defense to all Ground Units
+* Has 40 HP - Disabled at 30 Damage
+* Destroyed at 40 damage
+* Maximum 1 per territory
+
+## Other Changes
+
+### Updated Flags/Icons
+* Flags/Icons now properly reflect the flags of the nation during WW2 
+> USA, UK, France, and Italy have had their icons updated. Germany, Russia, China, and Japan have not been changed.
 
 # 0.2.1
 
