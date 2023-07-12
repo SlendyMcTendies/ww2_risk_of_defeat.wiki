@@ -22,7 +22,9 @@
 * Minor and Medium Factories now cost 30 PU instead of 20
 * Major Factories now cost 30 PU instead of 60
 * Only 1 Factory per type may be place per territory
-> You might be able to have 1 Minor Factory, 1 Medium Factory, and 1 Major Factor on a territory. Further Testing Needed.
+> You are able to have 1 Minor Factory, 1 Medium Factory, and 1 Major Factor on a territory.
+* You may upgrade a factory, then immediately place its lower tier counterpart on the same territory
+> For example, you may upgrade a Minor Factory to a Medium Factory, then immediately build a new Minor Factory on the same territory in the same turn
 
 ### Harbors & Airfields
 * Only 1 Harbor and Airfield may exist in a single territory (may have one of each, but not two of each anymore)
