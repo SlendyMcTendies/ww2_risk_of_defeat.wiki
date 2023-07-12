@@ -38,6 +38,12 @@ _**AIR ATTACK**_ is similar to the normal Attack stat but is unique to Air Units
 
 _**SUPPORT ON ATTACK**_ certain units can support other units when they are attacking, increasing the Attack stat of the units that are being supported. Units that have this stat will go into further detail on their Unit Overview page.
 
+_**SUPPORT ON DEFENSE**_ certain units can support other units when they are defending, increasing the Defense stat of the units that are being supported. Units that have this stat will go into further detail on their Unit Overview page.
+
+_**SUPPORT ON ATTACK & DEFENSE**_ certain units can support other units when they are attacking and defending, increasing the Attack and Defense stat of the units that are being supported. Units that have this stat will go into further detail on their Unit Overview page.
+
+> Regardless of the unit supporting or being supported, units can only support one other unit at once. For example, if there are 3 Infantry, and there's one Artillery unit that gives +1 Attack support to Infantry, only one Infantry unit will have their attack increased to 2, not all of them.
+
 ## Combat
 
 To make sure you understand how the combat system works, we'll look at a very basic example. Let's say two infantry units are fighting each other. Infantry units have an Attack Stat of 1 and a Defense Stat of 2. We'll talk more about these stats in a moment.
@@ -51,15 +57,15 @@ The flow of combat is as follows:
 * Attackers Decide to "Remain" (continue fighting) or "Retreat" (stop fighting)
 >This loop continues until one side loses all of their forces in that territory
 
-Attackers fire first so a 6-sided die is rolled for our Infantry unit. Let's say he's lucky and gets a 1. That means he hit the enemy! The defenders then select which casualties they take. 
+Attackers fire first, so a 6-sided die is rolled for our Infantry unit. Let's say he's lucky and gets a 1. That means he hit the enemy! The defenders then select which casualties they take. 
 
-Since the Defenders only have 1 Infantry unit in this example, that unit is the only one they can select. However, if there were other units involved in the fight, the defenders could have chosen a different unit be the casualty instead if it was better for them to lose a different unit. _(The TripleA engine defaults to the statistically optimal units to lose for that fight and that fight only, not for long-term strategies or tactics.)_
+Since the Defenders only have 1 Infantry unit in this example, that unit is the only one available and is automatically selected by the game. However, if there were other units aside from Infantry involved in the fight, the defenders could have chosen a different unit be the casualty instead if it was better for them to lose a different unit. _(The TripleA engine defaults to the statistically optimal units to lose for that round and that round only, not necessarily for long-term strategies or tactics.)_
 
 Now the Defenders get to "return fire" and roll their own 6-sided die. Even though we know that the defenders are going to lose their only unit, the Attackers might lose their unit as well! Infantry have a Defense Stat of 2, meaning they deal damage on a 1 OR 2, meaning they are twice as likely to get a hit as our attacker. For our example, we'll say the Defender got relatively unlucky and rolled a 4. That means the Attacker wins and captures the Defender's territory.
 
 If the Defender rolled a 1 or 2, then the Attacker's Infantry unit would also be removed at the end of the combat round and the Defender would technically win. Even though the Defender lost their unit, they still maintain control of the territory the unit was defending and can reinforce it as long as another enemy doesn't send units to the now undefended territory before the Defender's next turn.
 
-The combat flow gets more complicated when certain, special units get involved.
+The combat flow gets a little more complicated when certain units get involved, such as Submarines or AA Guns, but generally remains the same as described here. Details on how a unit may impact the flow of combat is described on their respective page.
 
 ## Non-Combat Moves
 
