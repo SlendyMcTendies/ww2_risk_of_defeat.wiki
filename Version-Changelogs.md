@@ -41,7 +41,7 @@
 
 ### AA Guns
 * AA Guns can now be selected as targets for Bombing Raids and die from any bombing damage taken
-> However, take note that each AA Gun must individually be selected (creating separate attacks), and AA Guns are able to fire at each individual attack before the aircraft have a chance to deal damage. Also, don't forget that AA Guns cannot fight back against ground targets by themselves - so if there's only AA Guns in a territory, don't send any planes there if you don't have to!.
+> However, take note that each AA Gun must individually be selected (creating separate attacks), and AA Guns are able to fire at each individual attack before the aircraft have a chance to deal damage. Also, don't forget that AA Guns cannot fight back against ground targets by themselves - so if there's only AA Guns in a territory, don't send any planes there if you don't have to!
 
 ## New Features
 
