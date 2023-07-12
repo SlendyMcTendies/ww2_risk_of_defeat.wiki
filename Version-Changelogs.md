@@ -5,8 +5,8 @@
 ### Unit Placement
 * Harbors ACTUALLY can't be placed on Landlocked territories anymore
 * No buildings can be placed on Pripet Marshes or Himalayas anymore
-* No buildings can be placed on AirPath 
-> AirPath is a "dummy" territory not intended to be used in any way and only exists to allow planes to cross the Sahara Desert
+* No buildings can be placed on 'AirPath' 
+> 'AirPath' is a dummy territory not intended to be used in any way and only exists to allow planes to cross the Sahara Desert while preventing ground units from doing so
 
 ## Balance Changes
 
@@ -31,6 +31,17 @@
 * Artillery no longer provides a defense bonus
 * Tactical Bombers no longer support Artillery, and now support Fighters with a +1 Defense bonus
 * Armor now also provides a +1 Attack and Defense bonus to Infantry
+* Artillery and Infantry/Mechanized Infantry have reciprocal support, meaning they provide bonuses to each other when in the same territory
+
+### Artillery Unit
+* Attack reduced to 1 (was 2)
+* Defense reduced to 1 (was 2)
+* Artillery receives a +1 to Attack and Defense if either Infantry, Mechanized Infantry, or Marines are in the same territory (does not stack)
+> Artillery requires coordinates to fire effectively, meaning a lack of "spotting" makes it hard to be effective.
+
+### AA Guns
+* AA Guns can now be selected as targets for Bombing Raids and die from any bombing damage taken
+> However, take note that each AA Gun must individually be selected (creating separate attacks), and AA Guns are able to fire at each individual attack before the aircraft have a chance to deal damage. Also, don't forget that AA Guns cannot fight back against ground targets by themselves - so if there's only AA Guns in a territory, don't send any planes there if you don't have to!.
 
 ## New Features
 
