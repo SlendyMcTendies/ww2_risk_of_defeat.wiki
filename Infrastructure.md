@@ -68,7 +68,7 @@ When a building is captured, it takes 5 damage.
 
 For each point of damage a building takes, you are able to deploy 1 less unit from that building until it is repaired (this still follows the rules concerning combined infrastructure). Repairs cost 2PU per point of damage.
 
-_**You can place 2 factories on a single territory, for a maximum of 5 buildings (2 Factories, 1 Airfield, 1 Harbor, and 1 Bunker).**_
+_**You can place 3 factories on a single territory, for a maximum of 6 buildings (3 Factories, 1 Airfield, 1 Harbor, and 1 Bunker).**_
 
 ### -Bombing Raids-
 
