@@ -8,9 +8,9 @@ Gameplay
 ---
 [Beginning the Game](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Beginning-the-Game)
 
-[Purchasing Units (Economy)](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Purchasing-Units-(Economy))
+[Purchasing Units](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Purchasing-Units-(Economy))
 
-[Politics (War and Alliances)](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Politics-(War-and-Alliances))
+[Politics](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Politics-(War-and-Alliances))
 
 [Combat Moves, Battles, and Non-Combat Moves](https://github.com/SlendyMcTendies/ww2_risk_of_defeat/wiki/Combat-Moves,-Battles,-and-Non-Combat-Moves)
 
