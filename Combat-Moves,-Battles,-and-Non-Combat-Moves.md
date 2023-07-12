@@ -44,7 +44,7 @@ _**SUPPORT ON DEFENSE**_ certain units can support other units when they are def
 
 _**SUPPORT ON ATTACK & DEFENSE**_ certain units can support other units when they are attacking and defending, increasing the Attack and Defense stat of the units that are being supported. Units that have this stat will go into further detail on their Unit Overview page.
 
-> Regardless of the unit supporting or being supported, units can only support one other unit at once. For example, if there are 3 Infantry, and there's one Artillery unit that gives +1 Attack support to Infantry, only one Infantry unit will have their attack increased to 2, not all of them.
+> Regardless of the unit supporting or being supported, units can only support one other unit at a time. For example, if there are 3 Infantry, and there's one Artillery unit that gives +1 Attack support to Infantry, only one Infantry unit will have their attack increased to 2, not all of them.
 
 ## Combat
 
