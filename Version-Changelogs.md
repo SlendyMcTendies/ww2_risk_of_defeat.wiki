@@ -54,6 +54,8 @@
 * Flags/Icons now properly reflect the flags of the nation during WW2 
 > USA, UK, France, and Italy have had their icons updated. Germany, Russia, China, and Japan have not been changed.
 
+---
+
 # 0.2.1
 
 ## Bug Fixes
@@ -63,6 +65,8 @@
 
 ## Other Changes
 * British player is now a more distinguishable shade of Orange
+
+---
 
 # 0.2.0
 
@@ -90,6 +94,8 @@
 
 ## Other Changes
 * Removed VC icons from the map
+
+---
 
 # 0.1.4
 
@@ -125,6 +131,8 @@
 ## Other Changes
 
 * The map now has a cleaner look on land territories; "Pro-Axis" and "Pro-Allies" along with other details have been removed due to causing confusion to new players
+
+---
 
 # 0.1.3
 
@@ -173,7 +181,7 @@ Large vessels ignoring Submarines during non-combat moves didn't make sense to m
 
 Capturing AA Guns needed to go. I foresaw the creation of Aircraft exclusion zones that would be completely impenetrable otherwise. However, to compensate, they can now shoot at land units.
 
-***
+---
 
 # 0.1.2
 
