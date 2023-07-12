@@ -36,6 +36,8 @@ _**TRANSPORTING CAPACITY**_ is a statistic that represents how much "space" a ve
 
 _**AIR ATTACK**_ is similar to the normal Attack stat but is unique to Air Units and only applies during Air-to-Air combat.
 
+_**AIR DEFENSE**_ is similar to the normal Defense stat but is unique to Air Units and only applies during Air-to-Air combat.
+
 _**SUPPORT ON ATTACK**_ certain units can support other units when they are attacking, increasing the Attack stat of the units that are being supported. Units that have this stat will go into further detail on their Unit Overview page.
 
 _**SUPPORT ON DEFENSE**_ certain units can support other units when they are defending, increasing the Defense stat of the units that are being supported. Units that have this stat will go into further detail on their Unit Overview page.
