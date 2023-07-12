@@ -62,15 +62,15 @@ Cruisers are the workhorses of naval combat. They are best used when transportin
 
 ### -Naval Bombardments-
 
-Naval Bombardments function similarly to AA Guns, but are offensive actions rather than defensive ones. Before normal combat begins, Naval Bombardment rolls once for each warship and ground unit performing the amphibious assault.
+Naval Bombardments function similarly to AA Guns, but are offensive actions rather than defensive ones. After the attacker's first roll, Naval Bombardment rolls one die for each warship and ground unit performing the amphibious assault. Naval Bombardments only roll once per invasion.
 
 Examples: 
 
-If there is 1 Cruiser, and 1 Marine Unit is performing an amphibious assault, there is 1 roll for the Naval Bombardment.
+If there is 1 Cruiser, and 1 Marine Unit is performing an amphibious assault, there is 1 die rolled for the Naval Bombardment.
 
-If there are 3 Cruisers, and 3 Marine Units are performing an amphibious assault, there are 3 rolls for the Naval Bombardment.
+If there are 3 Cruisers, and 3 Marine Units are performing an amphibious assault, there are 3 dice rolled for the Naval Bombardment.
 
-If there are 3 Cruisers, and 2 Marine Units are performing an amphibious assault, there are 2 rolls for the Naval Bombardment (the same would occur for 2 Cruisers and 3 Marine Units).
+If there are 3 Cruisers, and 2 Marine Units are performing an amphibious assault, there are 2 dice rolled for the Naval Bombardment (the same would occur for 2 Cruisers and 3 Marine Units).
 
 _Marine Units are not required for Naval Bombardments, they were simply the most practical example._
 
@@ -84,13 +84,11 @@ Bombard: 4
 
 Blockade: 2
 
-Transporting Capacity: 3
-
 ---
 
 Battleships are the pinnacle of traditional warfare. Artificial, pilotable, metal islands carrying the largest artillery ever seen while using rudimentary computing and hand-calculated trajectories to hit their target.
 
-While this romanticized reminiscence of a bygone era of war is hard to appreciate in TripleA or RISK of Defeat, Battleships are still a unit to be feared. Boasting the largest unmodified Attack and Defense stats in the game, and requiring two hits to bring down, they are not to be taken lightly.
+While this romanticized reminiscence of a bygone era of war is hard to appreciate in TripleA, Battleships are still a unit to be feared. Boasting the largest unmodified Attack and Defense stats in the game, and requiring two hits to bring down, they are not to be taken lightly.
 
 Battleships are best used to support large fleets of smaller ships, allowing the massive guns to make quick work of the enemy fleet, and providing greater support to amphibious assaults.
 
