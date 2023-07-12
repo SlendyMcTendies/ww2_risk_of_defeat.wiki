@@ -11,10 +11,14 @@ If a player controls at least 11 out of the 21 VCs, that player wins the game (t
 
 If a group of allied players controls at least 18 out of the 21 VCs between them, that group of allied players win the game.
 
-### Starting in 0.2.0:
+### 0.2.0 and later:
 
 All territories are considered "Victory Cities".
 
 A single player must control at least 152 territories, or an Alliance must achieve Global Domination (227 Territories) to be victorious.
 
 The Pripet Marshes and Himalayas do not count for either of these conditions.
+
+### 0.3.0 and later:
+
+If all other players Surrender, you (or your alliance) can automatically assume victory.
