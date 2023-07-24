@@ -1,3 +1,20 @@
+# 0.3.2 (Unreleased)
+
+## Bug Fixes
+
+### Submarines
+* Destroyers now properly disable Submarine Stealth, but Submarines can no longer intercept any sea units by themselves (whether surface vessels or other submarines)
+
+### Surrender System
+* Italians now properly transfer unit control to the Russians, Japanese, Americans, Chinese, and British 
+
+# 0.3.1
+
+## Bug Fixes
+
+### Unit Placement
+* Fixed Factories not allowing units to be placed
+
 # 0.3.0
 
 ## Bug Fixes
